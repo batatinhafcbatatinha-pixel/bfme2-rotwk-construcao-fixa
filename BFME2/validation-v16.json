@@ -1,0 +1,13 @@
+{
+  "revision": 16,
+  "maps": 46,
+  "special_castle_maps": 3,
+  "special_castles": 3,
+  "plots_per_special_castle": 6,
+  "original_lighting_preserved": true,
+  "atmospheric_fog_disabled": true,
+  "neutral_flags_visible": 3,
+  "archive_roundtrip": "PASS",
+  "sha256": "13e1548395161d5d9b3aeb8db03b2d78d90d22fedbfe2b753fec21f9afbb88e9",
+  "playtest": "NOT RUN"
+}

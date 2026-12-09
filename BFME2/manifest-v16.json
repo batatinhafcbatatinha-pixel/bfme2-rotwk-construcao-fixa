@@ -1,0 +1,6018 @@
+{
+  "game": "BFME2",
+  "status": "FILES VERIFIED; SCENARIO AND MINIMAP GAMEPLAY PENDING",
+  "factions": {
+    "Men": {
+      "buildings": [
+        "GondorFarm",
+        "GondorBarracks",
+        "GondorArcherRange",
+        "GondorStable",
+        "GondorWorkshop",
+        "GondorBattleTower",
+        "GondorWell",
+        "GondorStatue",
+        "GondorForge",
+        "GondorMarketPlace"
+      ],
+      "plots": 6,
+      "plot_radius": 260,
+      "outpost_plots_each": 3,
+      "AI_plan": [
+        "GondorFarm",
+        "GondorFarm",
+        "GondorBarracks",
+        "GondorFarm",
+        "GondorArcherRange",
+        "GondorStable",
+        "GondorFarm",
+        "GondorWorkshop",
+        "GondorForge",
+        "GondorFarm",
+        "GondorForge",
+        "GondorMarketPlace"
+      ],
+      "source_base": "bases/fortress_men/fortress_men.bse",
+      "fortress_file": "data/ini/object/goodfaction/structures/men/fortress.ini",
+      "parent_object": "MenFortress",
+      "child_object": "FP_MenFortress",
+      "citadel": "FP_MenFortressCitadel",
+      "porter": "MenPorter"
+    },
+    "Elves": {
+      "buildings": [
+        "ElvenMallornTree",
+        "ElvenBarracks",
+        "ElvenGreenPasture",
+        "ElvenEntMoot",
+        "ElvenStatue",
+        "ElvenBattleTower",
+        "ElvenMirrorOfGaladriel",
+        "EregionForge"
+      ],
+      "plots": 6,
+      "plot_radius": 260,
+      "outpost_plots_each": 3,
+      "AI_plan": [
+        "ElvenMallornTree",
+        "ElvenMallornTree",
+        "ElvenBarracks",
+        "ElvenMallornTree",
+        "ElvenGreenPasture",
+        "ElvenEntMoot",
+        "ElvenMallornTree",
+        "EregionForge",
+        "EregionForge",
+        "ElvenMallornTree",
+        "EregionForge",
+        "EregionForge"
+      ],
+      "source_base": "bases/fortress_elves/fortress_elves.bse",
+      "fortress_file": "data/ini/object/goodfaction/structures/elven/elvenfortress.ini",
+      "parent_object": "ElvenFortress",
+      "child_object": "FP_ElvenFortress",
+      "citadel": "FP_ElvenCitadel",
+      "porter": "ElvenPorter"
+    },
+    "Dwarves": {
+      "buildings": [
+        "DwarvenMineShaft",
+        "DwarfBarracks",
+        "DwarvenArcheryRange",
+        "DwarvenSiegeWorks",
+        "DwarvenSentryTower",
+        "DwarvenHearth",
+        "DwarvenStatue"
+      ],
+      "plots": 6,
+      "plot_radius": 260,
+      "outpost_plots_each": 3,
+      "AI_plan": [
+        "DwarvenMineShaft",
+        "DwarvenMineShaft",
+        "DwarfBarracks",
+        "DwarvenMineShaft",
+        "DwarvenArcheryRange",
+        "DwarvenSiegeWorks",
+        "DwarvenMineShaft",
+        "DwarfBarracks",
+        "DwarvenArcheryRange",
+        "DwarvenMineShaft",
+        "DwarvenArcheryRange",
+        "DwarvenSiegeWorks"
+      ],
+      "source_base": "bases/fortress_dwarven/fortress_dwarven.bse",
+      "fortress_file": "data/ini/object/goodfaction/structures/dwarven/dwarvenfortress.ini",
+      "parent_object": "DwarvenFortress",
+      "child_object": "FP_DwarvenFortress",
+      "citadel": "FP_DwarvenFortressCitadel",
+      "porter": "DwarvenPorter"
+    },
+    "Isengard": {
+      "buildings": [
+        "IsengardFurnace",
+        "IsengardLumberMill",
+        "IsengardUrukPit",
+        "IsengardWargPit",
+        "IsengardSiegeWorks",
+        "IsengardBattleTower",
+        "IsengardWargSentry",
+        "IsengardArmory"
+      ],
+      "plots": 6,
+      "plot_radius": 260,
+      "outpost_plots_each": 3,
+      "AI_plan": [
+        "IsengardFurnace",
+        "IsengardFurnace",
+        "IsengardUrukPit",
+        "IsengardFurnace",
+        "IsengardWargPit",
+        "IsengardSiegeWorks",
+        "IsengardFurnace",
+        "IsengardArmory",
+        "IsengardArmory",
+        "IsengardFurnace",
+        "IsengardArmory",
+        "IsengardArmory"
+      ],
+      "source_base": "bases/fortress_isengard/fortress_isengard.bse",
+      "fortress_file": "data/ini/object/evilfaction/structures/isengard/isengardfortress.ini",
+      "parent_object": "IsengardFortress",
+      "child_object": "FP_IsengardFortress",
+      "citadel": "FP_IsengardFortressCitadel",
+      "porter": "IsengardPorter"
+    },
+    "Mordor": {
+      "buildings": [
+        "MordorSlaughterHouse",
+        "MordorLumberMill",
+        "MordorOrcPit",
+        "MordorHaradrimPalace",
+        "MordorTrollCage",
+        "MordorSiegeWorks",
+        "MordorMumakilPen",
+        "MordorTavern",
+        "MordorBattleTower"
+      ],
+      "plots": 6,
+      "plot_radius": 260,
+      "outpost_plots_each": 3,
+      "AI_plan": [
+        "MordorSlaughterHouse",
+        "MordorSlaughterHouse",
+        "MordorOrcPit",
+        "MordorSlaughterHouse",
+        "MordorHaradrimPalace",
+        "MordorTrollCage",
+        "MordorSlaughterHouse",
+        "MordorSiegeWorks",
+        "MordorMumakilPen",
+        "MordorSlaughterHouse",
+        "MordorMumakilPen",
+        "MordorTavern"
+      ],
+      "source_base": "bases/fortress_mordor/fortress_mordor.bse",
+      "fortress_file": "data/ini/object/evilfaction/structures/mordor/mordorfortress.ini",
+      "parent_object": "MordorFortress",
+      "child_object": "FP_MordorFortress",
+      "citadel": "FP_MordorFortressCitadel",
+      "porter": "MordorPorter"
+    },
+    "Wild": {
+      "buildings": [
+        "WildMineShaft",
+        "WildLumberMill",
+        "GoblinCave",
+        "WildSpiderPit",
+        "GoblinFissure",
+        "WildSentryTower",
+        "WildTreasureTrove"
+      ],
+      "plots": 6,
+      "plot_radius": 260,
+      "outpost_plots_each": 3,
+      "AI_plan": [
+        "WildMineShaft",
+        "WildMineShaft",
+        "GoblinCave",
+        "WildMineShaft",
+        "WildSpiderPit",
+        "GoblinFissure",
+        "WildMineShaft",
+        "WildTreasureTrove",
+        "WildTreasureTrove",
+        "WildMineShaft",
+        "WildTreasureTrove",
+        "WildTreasureTrove"
+      ],
+      "source_base": "bases/fortress_wild/fortress_wild.bse",
+      "fortress_file": "data/ini/object/evilfaction/structures/wild/wildfortress.ini",
+      "parent_object": "WildFortress",
+      "child_object": "FP_WildFortress",
+      "citadel": "FP_WildFortressCitadel",
+      "porter": "WildPorter"
+    }
+  },
+  "sources": {
+    "maps/map mp evendim/map mp evendim.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "c68f0b7a6ab85883fa4aa6f78002a0f47df3c4331e96472992a0aef678a7fbce"
+    },
+    "maps/map mp fords of isen ii/map mp fords of isen ii.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "fa3b460c23f72821c7e19127bb90f7d97c27a7a2c485a44936b9c291173c0800"
+    },
+    "maps/map mp grey mountains/map mp grey mountains.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "6bdca02f19e7840ec533cb1915a1b590da8f3130141100ffa5f1fa29d81171a1"
+    },
+    "maps/map mp harlindon/map mp harlindon.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "58e2f77106321024a671885e2e73ef461ac0dfea4ae6d165c99dfe3044279a17"
+    },
+    "maps/map mp tournament hills/map mp tournament hills.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "4f30f7656ac84bc1327d4a23199dc232714580cb701592bd303b939405a41479"
+    },
+    "maps/map mp tournament udun/map mp tournament udun.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "5511f9b4aa5342722c48c7704593170159b7b3baa0aeaec89fdaac4d0c422154"
+    },
+    "maps/map mp weather hills/map mp weather hills.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "e067a08cee80c27a0e1dc7080a4657fa91b51fe3672990728d80a78fb3cc0a07"
+    },
+    "maps/map mp withered heath/map mp withered heath.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "4aa617b43316884982e54905b37cc1a2cf358fd8208240937b3cb90ec8e6ff93"
+    },
+    "maps/map wor arnor/map wor arnor.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "27a7923dc24a28ff34b62edd1d1c70d2e5b061d9cd6967f2a360ffaf9fed7875"
+    },
+    "maps/map wor black gate/map wor black gate.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "a53bfb0de8ba85a37c1c5e35f38f4758928737dd7ded4219beb33494d10adc7c"
+    },
+    "maps/map wor buckland/map wor buckland.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "5c7e41a02a1799bf36e469347557cd8c8252fc4f5c81b1dc2796d870a33b0e5a"
+    },
+    "maps/map wor cair andros/map wor cair andros.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "ed7d9f6c4aed23232a57a01ca4d70c24fe2c1f851715b7102695cc7b7526e414"
+    },
+    "maps/map wor celduin/map wor celduin.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "7914b66acefc7b7e4d028e8e7fe100994559fe9929a6307e2a50d87e49b16f39"
+    },
+    "maps/map wor dagorlad/map wor dagorlad.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "1c25d2b837e35c2d5cfbe97d160342653097fea9ab5c105a6e80d562bfd62b27"
+    },
+    "maps/map wor dead marshes/map wor dead marshes.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "ffb634662443ca93ad1553832010b1dd2102b6e83999cb2ffb688a110b734d5d"
+    },
+    "maps/map wor dol guldur/map wor dol guldur.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "02c0e0b4844f6e34d712eaee72178ebed8a7e8f81ebc0b1c07859489a3a54c9f"
+    },
+    "maps/map wor dunland/map wor dunland.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "1df68d09c071c53b89ab641bc41a85b95144cb5da0e7f0cc828ba62fe2d9fca1"
+    },
+    "maps/map wor enedwaith/map wor enedwaith.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "9ab01a284dd4ff66523b2ed172dac1a544d36a775b2135605c2044e3c67c19ca"
+    },
+    "maps/map wor erebor/map wor erebor.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "a50c4b8f34a672d599ac4ec36171c1a1e2c1ea53731f7a6a98d3b4689fb61452"
+    },
+    "maps/map wor ettenmoors/map wor ettenmoors.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "f3a79a801d558e15e31edb44a4e4a3de691010e0d0e49eba4d49296a80f52f21"
+    },
+    "maps/map wor fangorn/map wor fangorn.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "53c97567f97cda9196bebaf691bc8980aadcc41a1bae3d9b73d12d4b7182a00b"
+    },
+    "maps/map wor forlindon/map wor forlindon.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "a2265d488ab634e995677da94c0b9123ad1b450a27276d3c9f5c72fc4908b9f1"
+    },
+    "maps/map wor gap of rohan/map wor gap of rohan.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "bbd128483e3db7c111ef416b2574a81c2a085649c476d39fd56b70c4e3f9df11"
+    },
+    "maps/map wor gondor/map wor gondor.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "5ccd4ab9e8536ee61f26d73193375f999626ce69131ca9a6c9f710307b386231"
+    },
+    "maps/map wor grey havens/map wor grey havens.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "f3345e6015461b77ddea85369d7e9e3b3b0f8dedbca1973c4aefe108e71949e1"
+    },
+    "maps/map wor harad/map wor harad.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "3bdf873f812454364f0f164476670b1956a3587c8a4776d99119d39bedfb2c09"
+    },
+    "maps/map wor harlindon/map wor harlindon.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "c0e72d034c195b2d337e0ebc9d380710b724a6e3ec6877376e8d92e06c01d06e"
+    },
+    "maps/map wor helms deep/map wor helms deep.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "1a8b3e2732b25183f27223575da162db137b7ab91ff37b339a307343f7776af5"
+    },
+    "maps/map wor high pass/map wor high pass.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "6bd9801a93b9773da2905092706b67f5089c293321d12393baf5c69d9c1d43ff"
+    },
+    "maps/map wor iron hills/map wor iron hills.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "9606f4cc733ce7a7759d1a2c7d8b90a2d269fd662c66da1622254dbfbe136026"
+    },
+    "maps/map wor isengard/map wor isengard.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "7a20ca776eb46ac470a67398aa9e0ecfda8892205c98ed98a064af030385f59e"
+    },
+    "maps/map wor ithilien/map wor ithilien.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "321d25509d15e52d41a8da491aa71a57c53af38ff62113d10d89f0ade8f3b3ed"
+    },
+    "maps/map wor lorien/map wor lorien.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "687ea7d09c68e22fe56077c9b8c0f1e0613e25b3cac7b384638827637a3fa047"
+    },
+    "maps/map wor minas morgul/map wor minas morgul.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "e306e9bc916e5fac6d5a54b5d5df412cc1324b603e4d82a6380bc9d9af4858cb"
+    },
+    "maps/map wor minas tirith/map wor minas tirith.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "f526f8e7731b29b423cb9789abb1839cee9301f8c1eb533c1b4b4bda78050069"
+    },
+    "maps/map wor minhiriath/map wor minhiriath.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "f10564830de7e57953948eb51dae552bf5cd05a1f55a57a3d2c6fefb8f087394"
+    },
+    "maps/map wor mirkwood/map wor mirkwood.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "2fea00fe5ec726a21886df214a2fb592bf0cbb4b619bd5f4212149ae1adcafb7"
+    },
+    "maps/map wor mordor/map wor mordor.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "89da95c3810fdeff74979ddc5ec6f7d01bdfafac6679bda63ed0fa6b8f09ae0b"
+    },
+    "maps/map wor mount doom/map wor mount doom.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "d26b831b2536af2acd43a59b7a427510bcaa74e3acce1c4fcc157a7c8192bdbf"
+    },
+    "maps/map wor osgiliath/map wor osgiliath.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "621e664040918888e5260bd63565121abfdf78d6e76cc1716119a46ae84ef394"
+    },
+    "maps/map wor redhorn pass/map wor redhorn pass.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "3a12c1ec562ac1454e4ba64babbfea91b2f1e84744f0cd6e65c7b7853d19eceb"
+    },
+    "maps/map wor rhun/map wor rhun.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "e081f9c533d5018072d9df724a7e779cd30c45a0e9e9ed80396178db412ec2cc"
+    },
+    "maps/map wor rivendell/map wor rivendell.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "cad986d891e10938189a0369cca75589e4282f1db6742c84a97b5edbb7eb3466"
+    },
+    "maps/map wor rohan/map wor rohan.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "f20b8f18a7b3624c8dcc324dec07798c81ffd225cf75efba7b096ce594975ff5"
+    },
+    "maps/map wor shire/map wor shire.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "cd762def3c43bdc15c5f5eaffce139c457d3edd1c28bf2b0c61f3c3c5470e90d"
+    },
+    "maps/map wor tower hills/map wor tower hills.map": {
+      "archive": "E:\\BFME2\\Maps.big",
+      "sha256": "9d71f600d7ea5a7a98c06b466366333cf8efccae1294e591a18f29a46e12daff"
+    },
+    "data/ini/commandbutton.ini": {
+      "archive": "E:\\BFME2\\ini.big",
+      "sha256": "bd1af6bedd22acd39bd7571011ac153bd6c5e93543e5f487866e81652c9899c0"
+    },
+    "data/ini/commandset.ini": {
+      "archive": "E:\\BFME2\\ini.big",
+      "sha256": "3d57ff841b93428ce2118d4bff1871684003bb9eacd8d48865f03ce23e4c5300"
+    }
+  },
+  "AI_scripts_added": 266,
+  "automatic_levels": {
+    "DwarfBarracks": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_DwarvenBarracksLevel2",
+        "3": "Upgrade_DwarvenBarracksLevel3"
+      },
+      "production_module": "ModuleTag_06",
+      "menus": [
+        "DwarvenBarracksCommandSet",
+        "DwarvenBarracksCommandSetLevel2",
+        "DwarvenBarracksCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "DwarvenArcheryRange": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_DwarvenArcheryRangeLevel2",
+        "3": "Upgrade_DwarvenArcheryRangeLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "DwarvenArcheryRangeCommandSet",
+        "DwarvenArcheryRangeCommandSetLevel2",
+        "DwarvenArcheryRangeCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "DwarvenSiegeWorks": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_DwarvenForgeWorksLevel2",
+        "3": "Upgrade_DwarvenForgeWorksLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "DwarvenForgeWorksCommandSet",
+        "DwarvenForgeWorksCommandSetLevel2",
+        "DwarvenForgeWorksCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "ElvenBarracks": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_ElvenBarracksLevel2",
+        "3": "Upgrade_ElvenBarracksLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "ERElvenBarracksCommandSet",
+        "ElvenBarracksCommandSetLevel2",
+        "ElvenBarracksCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "ElvenGreenPasture": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_ElvenGreenPastureLevel2",
+        "3": "Upgrade_ElvenGreenPastureLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "ElvenGreenPastureCommandSet",
+        "ElvenGreenPastureCommandSetLevel2",
+        "ElvenGreenPastureCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "EregionForge": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_EregionForgeLevel2",
+        "3": "Upgrade_EregionForgeLevel3"
+      },
+      "production_module": "ModuleTag_06",
+      "menus": [
+        "EregionForgeCommandSet",
+        "EregionForgeCommandSetLevel2",
+        "EregionForgeCommandSetLevel3"
+      ],
+      "trains_units": false,
+      "experience": {
+        "2": 300,
+        "3": 1000
+      }
+    },
+    "GoblinCave": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_WildCaveLevel2",
+        "3": "Upgrade_WildCaveLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "GoblinCaveCommandSet",
+        "GoblinCaveCommandSetLevel2",
+        "GoblinCaveCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "GoblinFissure": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_WildFissureLevel2",
+        "3": "Upgrade_WildFissureLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "GoblinFissureCommandSet",
+        "GoblinFissureCommandSetLevel2",
+        "GoblinFissureCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "GondorArcherRange": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_GondorArcheryRangeLevel2",
+        "3": "Upgrade_GondorArcheryRangeLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "GondorArcheryCommandSet",
+        "GondorArcheryCommandSetLevel2",
+        "GondorArcheryCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 1000,
+        "3": 3600
+      }
+    },
+    "GondorBarracks": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_GondorBarracksLevel2",
+        "3": "Upgrade_GondorBarracksLevel3"
+      },
+      "production_module": "ModuleTag_06",
+      "menus": [
+        "GondorBarracksCommandSet",
+        "GondorBarracksCommandSetLevel2",
+        "GondorBarracksCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 400,
+        "3": 1800
+      }
+    },
+    "GondorForge": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_GondorForgeLevel2",
+        "3": "Upgrade_GondorForgeLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "GondorForgeCommandSet",
+        "GondorForgeCommandSetLevel2",
+        "GondorForgeCommandSetLevel3"
+      ],
+      "trains_units": false,
+      "experience": {
+        "2": 300,
+        "3": 1000
+      }
+    },
+    "GondorStable": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_GondorStableLevel2",
+        "3": "Upgrade_GondorStableLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "GondorStablesCommandSet",
+        "GondorStablesCommandSetLevel2",
+        "GondorStablesCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 2400,
+        "3": 4800
+      }
+    },
+    "GondorWorkshop": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_GondorWorkshopLevel2",
+        "3": "Upgrade_GondorWorkshopLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "GondorWorkshopCommandSet",
+        "GondorWorkshopCommandSetLevel2",
+        "GondorWorkshopCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 3200,
+        "3": 6400
+      }
+    },
+    "IsengardArmory": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_IsengardArmoryLevel2",
+        "3": "Upgrade_IsengardArmoryLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "IsengardArmoryCommandSetLevel1",
+        "IsengardArmoryCommandSetLevel2",
+        "IsengardArmoryCommandSetLevel3"
+      ],
+      "trains_units": false,
+      "experience": {
+        "2": 300,
+        "3": 1000
+      }
+    },
+    "IsengardSiegeWorks": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_IsengardSiegeWorksLevel2",
+        "3": "Upgrade_IsengardSiegeWorksLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "IsengardSiegeWorksCommandSetLevel1",
+        "IsengardSiegeWorksCommandSetLevel2",
+        "IsengardSiegeWorksCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "IsengardUrukPit": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_IsengardUrukPitLevel2",
+        "3": "Upgrade_IsengardUrukPitLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "IsengardUrukPitCommandSetLevel1",
+        "IsengardUrukPitCommandSetLevel2",
+        "IsengardUrukPitCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "IsengardWargPit": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_IsengardWargPitLevel2",
+        "3": "Upgrade_IsengardWargPitLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "IsengardWargPitCommandSetLevel1",
+        "IsengardWargPitCommandSetLevel2",
+        "IsengardWargPitCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "MordorHaradrimPalace": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_MordorHaradrimPalaceLevel2",
+        "3": "Upgrade_MordorHaradrimPalaceLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "MordorHaradrimPalaceCommandSetLevel1",
+        "MordorHaradrimPalaceCommandSetLevel2",
+        "MordorHaradrimPalaceCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "MordorMumakilPen": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_MordorMumakilPenLevel2",
+        "3": "Upgrade_MordorMumakilPenLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "MordorMumakilPenCommandSetLevel1",
+        "MordorMumakilPenCommandSetLevel2",
+        "MordorMumakilPenCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "MordorOrcPit": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_MordorOrcPitLevel2",
+        "3": "Upgrade_MordorOrcPitLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "MordorOrcPitCommandSetLevel1",
+        "MordorOrcPitCommandSetLevel2",
+        "MordorOrcPitCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "MordorSiegeWorks": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_MordorSiegeWorksLevel2",
+        "3": "Upgrade_MordorSiegeWorksLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "MordorSiegeWorksCommandSetLevel1",
+        "MordorSiegeWorksCommandSetLevel2",
+        "MordorSiegeWorksCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "MordorTavern": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_MordorTavernLevel2",
+        "3": "Upgrade_MordorTavernLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "MordorTavernCommandSetLevel1",
+        "MordorTavernCommandSetLevel2",
+        "MordorTavernCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "MordorTrollCage": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_MordorTrollCageLevel2",
+        "3": "Upgrade_MordorTrollCageLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "MordorTrollCageCommandSetLevel1",
+        "MordorTrollCageCommandSetLevel2",
+        "MordorTrollCageCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "WildSpiderPit": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_WildSpiderPitLevel2",
+        "3": "Upgrade_WildSpiderPitLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "WildSpiderPitCommandSet",
+        "WildSpiderPitCommandSetLevel2",
+        "WildSpiderPitCommandSetLevel3"
+      ],
+      "trains_units": true,
+      "experience": {
+        "2": 600,
+        "3": 1800
+      }
+    },
+    "WildTreasureTrove": {
+      "paid_rank_upgrades": {
+        "2": "Upgrade_WildTreasureTroveLevel2",
+        "3": "Upgrade_WildTreasureTroveLevel3"
+      },
+      "production_module": "ProductionUpdateModuleTag",
+      "menus": [
+        "WildTreasureTroveCommandSet",
+        "WildTreasureTroveCommandSetLevel2",
+        "WildTreasureTroveCommandSetLevel3"
+      ],
+      "trains_units": false,
+      "experience": {
+        "2": 300,
+        "3": 1000
+      }
+    }
+  },
+  "external_sites": {
+    "maps/map mp evendim/map mp evendim.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          269.4704284667969,
+          1522.725341796875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 987.7169457911401
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          1475.7435302734375,
+          4751.01513671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 950.3580366226873
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          854.5623168945312,
+          2151.442138671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 679.7103244360076
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1331.5546875,
+          766.33642578125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 815.5630544785606
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2836.48486328125,
+          856.8346557617188,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 670.7955344890222
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4230.35498046875,
+          1141.9798583984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 654.1898619134807
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4136.94677734375,
+          2821.52392578125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 688.7259391140475
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3824.739501953125,
+          4269.44970703125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 655.7548790675019
+      }
+    ],
+    "maps/map mp fords of isen ii/map mp fords of isen ii.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1080.0,
+          160.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2019.2522925422054
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2480.0,
+          3030.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1899.0140849864222
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          820.0,
+          1710.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 669.0449647809133
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2090.0,
+          270.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1028.4365660554095
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1550.0,
+          2990.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1053.1261349475812
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3130.0,
+          1390.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 705.651428375648
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1430.0,
+          1840.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 901.0253804348444
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2540.0,
+          1380.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 843.6765385493842
+      }
+    ],
+    "maps/map mp grey mountains/map mp grey mountains.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          2240.0,
+          2910.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1908.885250123813
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3560.0,
+          2840.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1669.0774545400643
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4261.0986328125,
+          771.8685913085938,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 650.1099414959695
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1850.0,
+          4190.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 733.9605031679594
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1370.0,
+          1710.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 818.4281498483956
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4380.0,
+          4880.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 824.1187518936155
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3570.0,
+          1840.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 923.953160681384
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1190.0,
+          3590.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 910.9810574361243
+      }
+    ],
+    "maps/map mp harlindon/map mp harlindon.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1780.0,
+          1890.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2400.5307507570983
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3040.0,
+          2760.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1363.2754352019288
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2020.0,
+          3730.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 647.8085613863393
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3593.3515625,
+          2483.43017578125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 771.7207998554002
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2480.0,
+          3410.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 776.2338933629725
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3625.170654296875,
+          1923.1549072265625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 897.009675423393
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3130.0,
+          3340.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1067.1194087805093
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3642.980712890625,
+          3289.09521484375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1119.1143735794467
+      }
+    ],
+    "maps/map mp tournament hills/map mp tournament hills.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          2217.534423828125,
+          2787.9462890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1672.7922333921558
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2487.815673828125,
+          1602.440185546875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1245.5846108872427
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1212.857421875,
+          1987.470947265625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 658.135939470032
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1932.1700439453125,
+          1229.960693359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 654.900142159629
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3004.373046875,
+          1247.438232421875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 674.793808746535
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3755.7939453125,
+          1918.213134765625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 661.2236586514448
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3746.62109375,
+          3052.052490234375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 661.9210875517989
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3040.458251953125,
+          3784.404296875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 645.2792141576184
+      }
+    ],
+    "maps/map mp tournament udun/map mp tournament udun.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          400.0,
+          3600.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 848.5281374238571
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3600.0,
+          3600.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 848.5281374238571
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3700.0,
+          1000.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 688.3876568903482
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          300.0,
+          3000.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 700.0
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3700.0,
+          3000.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 700.0
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1000.0,
+          300.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 700.0
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3000.0,
+          300.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 696.004003226016
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1000.0,
+          3700.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 700.0
+      }
+    ],
+    "maps/map mp weather hills/map mp weather hills.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          4708.46630859375,
+          221.6470947265625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1609.8974105860639
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          221.3822021484375,
+          4695.759765625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1562.6455433953631
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2270.0,
+          4860.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 662.270002021514
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4489.5595703125,
+          3329.91015625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 627.1067376165081
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3629.205078125,
+          2532.394775390625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 976.268093318424
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2200.0,
+          1290.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 672.3398395372556
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1463.2674560546875,
+          1993.8756103515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 622.2732092740839
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1237.5970458984375,
+          2495.0654296875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 872.6859712040425
+      }
+    ],
+    "maps/map mp withered heath/map mp withered heath.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          394.0998840332031,
+          4204.79931640625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2420.004188911868
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3430.0,
+          820.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2317.247100217611
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          553.1319580078125,
+          615.7828979492188,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 631.199728496923
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3430.0,
+          4350.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 653.9291912314097
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1160.0,
+          1550.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 646.8694622952382
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2300.0,
+          4020.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 694.4573452214798
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2010.0,
+          1090.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 914.6538918493326
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1980.0,
+          4530.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 815.5004924340577
+      }
+    ],
+    "maps/map wor arnor/map wor arnor.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1506.0675048828125,
+          2028.6529541015625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1499.1013442166886
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          1984.3087158203125,
+          3465.56689453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1324.7237973748026
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3128.848388671875,
+          2772.112548828125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 864.9890195343246
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1826.1405029296875,
+          1399.93603515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1265.6094596329324
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2920.72509765625,
+          446.5146484375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 667.4760544846886
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          849.2310791015625,
+          2043.961669921875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1313.3701981359607
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2149.329833984375,
+          2913.037353515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1350.4954699970738
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2069.052978515625,
+          802.044189453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1209.0519596005229
+      }
+    ],
+    "maps/map wor black gate/map wor black gate.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1902.2337646484375,
+          2494.646240234375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1403.8158306818982
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          4275.0,
+          2495.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1388.758438318198
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3498.466796875,
+          3118.05615234375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 745.633746515696
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1528.1553955078125,
+          1507.1253662109375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 877.5878840656076
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          796.6334228515625,
+          798.6690063476562,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1006.5299735388545
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3095.6708984375,
+          4226.8046875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 823.5543240004336
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1601.133544921875,
+          2011.5579833984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 942.4380081364384
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2554.785888671875,
+          1531.8477783203125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1112.7948376829731
+      }
+    ],
+    "maps/map wor buckland/map wor buckland.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1961.7742919921875,
+          1650.966064453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1338.3961243967287
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          717.7324829101562,
+          1468.184326171875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 873.4700385694078
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2424.29638671875,
+          2396.165283203125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 630.424017940673
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1625.8126220703125,
+          2265.3505859375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1167.7943803401558
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          257.76031494140625,
+          1148.8638916015625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 639.9370632883895
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2996.703857421875,
+          1236.601806640625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 627.4227275406342
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1244.8270263671875,
+          1661.85888671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1242.8914649439628
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1636.879638671875,
+          1120.5413818359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1164.944149345536
+      }
+    ],
+    "maps/map wor cair andros/map wor cair andros.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1254.7515869140625,
+          2721.551513671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1872.1930030673207
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2625.24365234375,
+          3540.783203125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1696.4649728439285
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3206.624267578125,
+          1213.5960693359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 918.6861150637337
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1306.4530029296875,
+          389.866943359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 620.1890259236471
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3214.021484375,
+          3120.538818359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1073.1710974888747
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1743.3634033203125,
+          775.1597290039062,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 825.1395185456829
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3669.014892578125,
+          818.8837280273438,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1278.056191591102
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          452.37298583984375,
+          1787.71826171875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1024.4490977483354
+      }
+    ],
+    "maps/map wor celduin/map wor celduin.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          4264.205078125,
+          681.45947265625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 3474.402637099211
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          269.5801086425781,
+          3919.537353515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 3356.85032510588
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          751.2197265625,
+          1362.88671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 805.6709871515015
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3799.341796875,
+          3391.556884765625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 782.6658968492594
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          252.6444091796875,
+          1346.567138671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 834.8225390578101
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4144.10986328125,
+          3028.184814453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1126.5406065053387
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1967.4619140625,
+          172.75897216796875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1449.506610009049
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2428.82958984375,
+          4395.31884765625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1597.2531423066316
+      }
+    ],
+    "maps/map wor dagorlad/map wor dagorlad.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1478.769775390625,
+          2335.70361328125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1657.4991113505912
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3919.15673828125,
+          1986.6597900390625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1401.6775892588341
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1327.8873291015625,
+          1458.3515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1004.4851774671956
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2516.49169921875,
+          1308.0799560546875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 935.480439295127
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4037.51123046875,
+          1526.7537841796875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1056.1841590274284
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3972.51904296875,
+          2469.8525390625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1093.7218210495812
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2274.102783203125,
+          3184.490966796875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1116.3092284732897
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1743.6837158203125,
+          3349.8369140625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 989.3125340900832
+      }
+    ],
+    "maps/map wor dead marshes/map wor dead marshes.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          315.1763000488281,
+          539.9594116210938,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1197.9407907125542
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2823.7509765625,
+          2925.191650390625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1088.3870579324716
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2134.48828125,
+          1732.799560546875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 890.1576004270536
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1233.966796875,
+          2162.425048828125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 675.4313641317374
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1790.0166015625,
+          2513.425048828125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1060.7915890193904
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1899.8629150390625,
+          4564.02978515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 742.0427607147868
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4696.29736328125,
+          3098.664794921875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 829.4055179940756
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4600.28076171875,
+          1291.4482421875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 773.3231555336329
+      }
+    ],
+    "maps/map wor dol guldur/map wor dol guldur.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          729.1134033203125,
+          2505.955810546875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1848.2994996611849
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2151.0,
+          802.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1595.4074714630115
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1181.1514892578125,
+          4421.833984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 686.0496719019867
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1352.6947021484375,
+          628.1318359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 862.2679528155543
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3158.8544921875,
+          823.117431640625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 674.7904299248638
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3177.0,
+          3614.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 636.0486439415024
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1186.3785400390625,
+          3919.66552734375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 804.8581049659391
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1034.23291015625,
+          1390.01708984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1038.0439405477755
+      }
+    ],
+    "maps/map wor dunland/map wor dunland.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          2977.12890625,
+          506.3798828125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2444.824082485542
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          1521.211669921875,
+          3990.31982421875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2241.8914254731594
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3279.781982421875,
+          3293.5712890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 635.6598532126686
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1143.9794921875,
+          1314.5712890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 689.3771518350783
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3519.699462890625,
+          2193.05908203125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 673.042593790343
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          604.0511474609375,
+          1058.37939453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 838.7933005927666
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3765.037353515625,
+          3544.88037109375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 710.817986386627
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1110.0,
+          2720.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 908.7948540396748
+      }
+    ],
+    "maps/map wor enedwaith/map wor enedwaith.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1888.7344970703125,
+          2478.09130859375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1523.557440942267
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2794.331298828125,
+          3181.530029296875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1111.9625776035587
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3969.576416015625,
+          1876.7940673828125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 952.4500227341296
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1080.0,
+          1700.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 650.6919393998976
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3790.0,
+          3030.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 721.1102550927978
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1535.3681640625,
+          3353.600341796875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 626.6697245830185
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2476.609130859375,
+          1729.8270263671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1493.2027647521306
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1750.0,
+          1730.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 975.9098319004681
+      }
+    ],
+    "maps/map wor erebor/map wor erebor.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          4694.40087890625,
+          306.5637512207031,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 4107.8302850305945
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          575.04931640625,
+          4500.3291015625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 3835.883420366596
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          306.94989013671875,
+          1487.4302978515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 989.2966431754985
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3663.23583984375,
+          4197.3359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 811.8789912778376
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1584.474365234375,
+          291.99078369140625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1021.9067526840736
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4088.073486328125,
+          3764.953125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 815.4466768469333
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1535.471435546875,
+          1289.703125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1203.8153676475
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4076.76904296875,
+          2801.6494140625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1744.4239618300817
+      }
+    ],
+    "maps/map wor ettenmoors/map wor ettenmoors.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          3210.0,
+          3140.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1722.0046457544765
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          1194.416748046875,
+          923.1177368164062,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1686.7027372059722
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2250.0,
+          1110.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 648.9992295835181
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1424.188720703125,
+          2053.871337890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 740.0360101963886
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2500.0,
+          2080.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 675.4257916307313
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1920.0,
+          2220.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 911.7495467869002
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3070.0,
+          2110.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 698.5699678629193
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          470.0,
+          3540.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1060.275238455073
+      }
+    ],
+    "maps/map wor fangorn/map wor fangorn.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1775.718017578125,
+          3194.08154296875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1826.3536211360308
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2239.8076171875,
+          632.32421875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1194.8964267916492
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          606.8713989257812,
+          2258.626708984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 646.6129303353312
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2736.16552734375,
+          2283.55908203125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 638.0186798743879
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          751.9137573242188,
+          642.326904296875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1003.7723803977916
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3142.899169921875,
+          948.0867309570312,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 764.8746123829799
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1410.19140625,
+          2661.3857421875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1181.2619999065269
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2059.569091796875,
+          2167.698974609375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 945.4051274358304
+      }
+    ],
+    "maps/map wor forlindon/map wor forlindon.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          3006.18798828125,
+          3324.02392578125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2273.373381787965
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3623.4384765625,
+          1975.7396240234375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1303.6924086366362
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3043.95458984375,
+          1280.3272705078125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 625.5599230617366
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1367.7808837890625,
+          3358.437744140625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 634.9111450661636
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3622.357666015625,
+          1281.1904296875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 652.2037460964673
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1880.7669677734375,
+          3001.42236328125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1199.1597488114228
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3811.517578125,
+          229.0628662109375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 699.9097200597117
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1938.5599365234375,
+          3594.712890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1230.4886559629563
+      }
+    ],
+    "maps/map wor gap of rohan/map wor gap of rohan.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          3450.0,
+          3970.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2449.693858423946
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          1188.7645263671875,
+          423.380615234375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2240.3228730609185
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          230.0,
+          2780.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 838.6298349093001
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2510.637939453125,
+          1876.0289306640625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 713.4508010360922
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          948.41015625,
+          1734.60888671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 932.0949553388114
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3564.879638671875,
+          2225.579833984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 806.5620968803247
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          402.4149475097656,
+          3400.70458984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 990.4854318333926
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3919.526611328125,
+          1165.215576171875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 864.9422536290439
+      }
+    ],
+    "maps/map wor gondor/map wor gondor.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1962.1243896484375,
+          3007.1572265625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1162.9722510624613
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          4371.03125,
+          3906.484375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1118.6893271326824
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3735.304443359375,
+          2278.463134765625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 677.9471309513555
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1591.2886962890625,
+          2485.971435546875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 651.4711220315718
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3198.4130859375,
+          3388.123046875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 727.8384971612543
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3555.1103515625,
+          4529.5634765625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 847.3513255998491
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1267.8603515625,
+          2966.506103515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1036.1941352037065
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2462.119140625,
+          1691.8388671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 967.8976756507324
+      }
+    ],
+    "maps/map wor grey havens/map wor grey havens.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          340.0,
+          2610.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1391.9463982773416
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          4790.0,
+          1060.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1203.5879787199128
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4212.3837890625,
+          975.1539306640625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 628.4513948110942
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          800.0,
+          3210.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 644.475948607482
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3930.0,
+          3240.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 909.9567697025183
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2630.0,
+          1040.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1044.3996418395375
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          410.0,
+          3680.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 669.8177335552383
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2020.0,
+          4290.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1071.2558572137489
+      }
+    ],
+    "maps/map wor harad/map wor harad.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          456.657470703125,
+          847.9945678710938,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1306.367565189173
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2626.532958984375,
+          2104.015380859375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1277.68893250258
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3273.359619140625,
+          325.2052001953125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 872.417316278787
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1246.47216796875,
+          1287.0391845703125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 928.5823157136616
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1883.9759521484375,
+          3012.235595703125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 642.3799630612057
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          331.6473693847656,
+          2948.08544921875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 680.6067527709212
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2585.916015625,
+          1255.3599853515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 915.0045705175963
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          767.4039306640625,
+          254.288330078125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 970.9184157408305
+      }
+    ],
+    "maps/map wor harlindon/map wor harlindon.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          4450.0,
+          3790.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1360.057027224643
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3130.0,
+          3340.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1067.1194087805093
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1910.0,
+          3160.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1016.5136496870074
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2020.0,
+          3730.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 647.8085613863393
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3593.3515625,
+          2483.43017578125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 771.7207998554002
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3040.0,
+          2760.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1037.304198391195
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2502.218017578125,
+          3400.8701171875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 785.6808602398293
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3625.170654296875,
+          1923.1549072265625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 897.009675423393
+      }
+    ],
+    "maps/map wor helms deep/map wor helms deep.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1048.461669921875,
+          3189.913330078125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1497.2917546625572
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2425.8515625,
+          1975.8548583984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1336.1022444598157
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1583.677001953125,
+          1111.123779296875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 707.4166753471457
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2690.485107421875,
+          872.9332275390625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 717.5476824262973
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1700.332763671875,
+          1577.5335693359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 809.6484170590695
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2115.3837890625,
+          2609.327392578125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 958.2709710680291
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1246.6708984375,
+          812.8870849609375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 760.6599575426699
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3653.667724609375,
+          299.4248352050781,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 726.3125149989726
+      }
+    ],
+    "maps/map wor high pass/map wor high pass.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          3515.3173828125,
+          828.780517578125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2576.0682677980617
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          513.43408203125,
+          3084.906005859375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2540.0231973856094
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2563.546142578125,
+          2974.199462890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 827.7522255566394
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1334.4639892578125,
+          837.4273681640625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 667.5620124166315
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3555.812744140625,
+          2491.61376953125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 944.2751236114134
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          304.8238525390625,
+          1574.7879638671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1105.671780426396
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2847.474365234375,
+          2233.27490234375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1237.489210500691
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1894.15576171875,
+          991.934814453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1243.761040527546
+      }
+    ],
+    "maps/map wor iron hills/map wor iron hills.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          369.2552185058594,
+          3360.07177734375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2654.674103501294
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3509.555419921875,
+          616.6082763671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2569.539637697381
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          947.139892578125,
+          1425.3944091796875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 701.4883909073974
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3713.413330078125,
+          2687.9560546875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 681.5717560561135
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1408.74853515625,
+          362.3865661621094,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 718.7997593893407
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2440.0,
+          3350.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 812.6834696848221
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1636.815185546875,
+          1390.4644775390625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1062.0287198337953
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2079.012451171875,
+          2755.670166015625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1226.3027892018174
+      }
+    ],
+    "maps/map wor isengard/map wor isengard.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          3060.0,
+          2010.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1647.407617389144
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          1799.0418701171875,
+          2419.54248046875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1470.9253396209776
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2760.0,
+          900.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 824.2936058541815
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1269.955078125,
+          314.85113525390625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 929.7149527263462
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3550.0,
+          1370.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 977.5001560600393
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1266.441162109375,
+          2129.032470703125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 974.187922118261
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2431.94580078125,
+          368.2243347167969,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 985.2067429335136
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1991.6214599609375,
+          1469.1575927734375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1047.7558663708498
+      }
+    ],
+    "maps/map wor ithilien/map wor ithilien.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          2092.07568359375,
+          2978.673828125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1518.227341524845
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2386.985595703125,
+          1802.830078125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1302.8491582742904
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          280.448486328125,
+          2481.105712890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 665.9543770670277
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2316.093994140625,
+          1241.113037109375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 737.9756089208175
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1196.128173828125,
+          2937.123779296875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 891.3576986185531
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1137.83544921875,
+          356.0194091796875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1033.5020151402482
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          309.1158447265625,
+          1370.39501953125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 918.5562655950622
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          753.28857421875,
+          1161.528564453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 962.3857667901706
+      }
+    ],
+    "maps/map wor lorien/map wor lorien.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1799.3271484375,
+          788.1985473632812,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2112.905833519055
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3445.010009765625,
+          569.9935302734375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1781.930753954821
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3446.766845703125,
+          1691.0867919921875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 660.8424976892002
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1357.8748779296875,
+          1684.902587890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1145.8343335331845
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3584.8037109375,
+          1132.7933349609375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1227.2187212161668
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1732.038330078125,
+          2196.885498046875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1233.6485506603055
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2374.49267578125,
+          718.4454956054688,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1952.536687994534
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1332.4658203125,
+          1093.539306640625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1599.761779122282
+      }
+    ],
+    "maps/map wor minas morgul/map wor minas morgul.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          249.42352294921875,
+          249.3614501953125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1370.178821901601
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2540.0,
+          4140.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1247.1062443616315
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3460.0,
+          2800.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1087.4802936249687
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1474.836669921875,
+          1125.887939453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 885.0954109033948
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          279.716064453125,
+          879.9163208007812,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 747.4183299111871
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2640.0,
+          3510.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1162.3723868797215
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1075.205322265625,
+          247.9713134765625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1031.2369542317217
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          850.3621826171875,
+          808.9403076171875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 873.4664179152836
+      }
+    ],
+    "maps/map wor minas tirith/map wor minas tirith.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1621.653564453125,
+          1193.423583984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1113.4455810705333
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3131.6357421875,
+          1926.0849609375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1042.692608787299
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2405.032470703125,
+          2526.894775390625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 654.4359756641779
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          431.3653259277344,
+          1219.237548828125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 751.6927339494185
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2140.1787109375,
+          345.36846923828125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 706.253914216325
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2367.88916015625,
+          1981.583740234375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 862.8350662631233
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2540.119140625,
+          1399.265869140625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 807.1636817054549
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3082.099609375,
+          1293.125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 725.6017999068201
+      }
+    ],
+    "maps/map wor minhiriath/map wor minhiriath.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          2138.34521484375,
+          3000.72265625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1480.0863436856375
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2388.57373046875,
+          1584.4119873046875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1416.1347319299514
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          449.3760986328125,
+          1323.1956787109375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 643.1769434760903
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3013.306640625,
+          355.82708740234375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 663.8988161515244
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3590.837646484375,
+          2760.264892578125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 781.3906219339168
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          267.3602294921875,
+          3963.749755859375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 649.8136648893051
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1242.033203125,
+          1326.5570068359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 743.8701841785595
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3359.10302734375,
+          1445.1597900390625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 708.6378853847488
+      }
+    ],
+    "maps/map wor mirkwood/map wor mirkwood.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1773.347900390625,
+          2377.693359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 2043.6291154818641
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3879.560791015625,
+          2343.141357421875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1957.733758937594
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4841.8662109375,
+          1096.318603515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 654.1996945790835
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3226.519287109375,
+          337.86102294921875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 666.5404987571935
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1399.5267333984375,
+          946.7701416015625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 864.0042527890959
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          917.4143676757812,
+          3691.21240234375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 697.9881829647909
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3087.690185546875,
+          4710.92626953125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 628.7572042760146
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4690.7724609375,
+          3669.98388671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 696.64605353699
+      }
+    ],
+    "maps/map wor mordor/map wor mordor.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          4750.72705078125,
+          4095.539306640625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1066.2679890482477
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          4760.0,
+          950.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 999.0223292160972
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          241.3720703125,
+          2391.68994140625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 747.5244187990332
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          230.0,
+          2970.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 638.7040393427941
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1340.0,
+          4810.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 641.5247401793051
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3950.0,
+          4580.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 699.2654268127127
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3636.088134765625,
+          3427.765625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 687.3147334151591
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4230.0,
+          1090.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 773.1797607266735
+      }
+    ],
+    "maps/map wor mount doom/map wor mount doom.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          4280.22900390625,
+          397.7978515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1654.9204592275883
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          698.369384765625,
+          4451.8134765625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1564.7000496756073
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3579.383056640625,
+          2011.303955078125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 711.8306586415177
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3358.845458984375,
+          397.4742431640625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 760.3071840082381
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1623.521240234375,
+          4550.6708984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 694.8946867005742
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          240.202880859375,
+          1851.8155517578125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 849.1707251905785
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3229.84326171875,
+          2378.713623046875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1028.2446048574686
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3379.81640625,
+          1127.215576171875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 866.8247544054568
+      }
+    ],
+    "maps/map wor osgiliath/map wor osgiliath.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1528.641357421875,
+          2970.840087890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1032.6499977793248
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          1274.286865234375,
+          300.05230712890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 988.2967314510094
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2968.0634765625,
+          1534.22509765625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 801.288537380612
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2280.08984375,
+          2239.7158203125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 842.1928689571085
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          834.4287109375,
+          2170.2333984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 701.7031788690803
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          500.36993408203125,
+          1659.5830078125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 724.5826037961621
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1853.4552001953125,
+          884.6373901367188,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 861.5107781242867
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2835.359375,
+          2045.6968994140625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 866.6452275081755
+      }
+    ],
+    "maps/map wor redhorn pass/map wor redhorn pass.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          3784.995849609375,
+          3288.85107421875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 3093.5794658288105
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          430.9358215332031,
+          1168.81787109375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1557.2786121797378
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1015.184814453125,
+          3294.875732421875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 657.7994636093609
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1300.6820068359375,
+          264.67828369140625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 844.3846554531585
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1084.41943359375,
+          2124.6083984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 660.0058449023558
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1133.4432373046875,
+          1151.1817626953125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1139.792510638649
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          472.5592956542969,
+          2093.4833984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 660.4950500497628
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          847.6967163085938,
+          628.0380859375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1252.873867306027
+      }
+    ],
+    "maps/map wor rhun/map wor rhun.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          3711.58447265625,
+          4920.1611328125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1021.755093811504
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          3411.0849609375,
+          2356.005859375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 999.6849445665711
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1085.0709228515625,
+          2547.422607421875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 665.5253922326806
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          4260.57666015625,
+          1498.707763671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 923.7800504256635
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1681.138916015625,
+          954.7593994140625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 704.0477853628333
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3825.40380859375,
+          1228.1075439453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 757.9452596392887
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3790.798095703125,
+          3222.583984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 986.9532726314908
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          312.6027526855469,
+          3587.053466796875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 631.9235269276302
+      }
+    ],
+    "maps/map wor rivendell/map wor rivendell.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          3481.855224609375,
+          1409.9368896484375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1629.10813378484
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          953.4949951171875,
+          3336.399169921875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1426.5095495414548
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2624.82568359375,
+          894.37744140625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 629.0216221788701
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          965.1627197265625,
+          1068.692626953125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 698.0731160140766
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1480.0,
+          3570.0,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 928.9241088485109
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1510.66552734375,
+          1265.67529296875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 891.2308057638893
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1493.5684814453125,
+          2944.71533203125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 970.5724114244821
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3608.570556640625,
+          3125.788330078125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1247.1055497330503
+      }
+    ],
+    "maps/map wor rohan/map wor rohan.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          394.4569091796875,
+          439.7453918457031,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1885.180041138598
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2555.35791015625,
+          2311.843017578125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1631.9453347446179
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1262.035400390625,
+          1780.081787109375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 765.6361664574313
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1354.2520751953125,
+          937.1022338867188,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 975.0162083711456
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1479.4390869140625,
+          2314.3701171875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 779.5715428858406
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1809.0537109375,
+          1580.9747314453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1008.5359369845877
+      }
+    ],
+    "maps/map wor shire/map wor shire.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          331.8968200683594,
+          3065.929443359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1597.9617310333167
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          4670.38232421875,
+          2220.846435546875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1472.8218071157041
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1529.514404296875,
+          2973.42333984375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 798.206973191202
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2425.977294921875,
+          2960.5546875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 822.9962657581431
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2742.5283203125,
+          2564.064453125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 872.191308032709
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3762.38818359375,
+          1521.6644287109375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 654.7282225647466
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1857.48681640625,
+          537.6923217773438,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 920.5924527332414
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2191.2646484375,
+          2458.574462890625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 785.170810591059
+      }
+    ],
+    "maps/map wor tower hills/map wor tower hills.map": [
+      {
+        "name": "FP_Outpost0",
+        "type": "FP_OutpostFlag0",
+        "position": [
+          1896.0941162109375,
+          530.232666015625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1224.852691380779
+      },
+      {
+        "name": "FP_Outpost1",
+        "type": "FP_OutpostFlag1",
+        "position": [
+          2230.70849609375,
+          2817.8623046875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1156.9854381681891
+      },
+      {
+        "name": "FP_Settlement0",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1066.9798583984375,
+          2813.468505859375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 629.1959670002938
+      },
+      {
+        "name": "FP_Settlement1",
+        "type": "FP_SettlementFlag",
+        "position": [
+          2473.3701171875,
+          643.053466796875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 777.9617239988211
+      },
+      {
+        "name": "FP_Settlement2",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3835.728515625,
+          2364.76513671875,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 1063.9251361476825
+      },
+      {
+        "name": "FP_Settlement3",
+        "type": "FP_SettlementFlag",
+        "position": [
+          1070.6968994140625,
+          1300.12353515625,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 731.6338788090887
+      },
+      {
+        "name": "FP_Settlement4",
+        "type": "FP_SettlementFlag",
+        "position": [
+          527.994873046875,
+          2485.960693359375,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 839.3409711396849
+      },
+      {
+        "name": "FP_Settlement5",
+        "type": "FP_SettlementFlag",
+        "position": [
+          3560.625244140625,
+          1550.833251953125,
+          0.0
+        ],
+        "placement": "native farm marker",
+        "nearest_start_distance": 943.1422097792914
+      }
+    ]
+  },
+  "activated_maps": [
+    "maps/map mp evendim/map mp evendim.map",
+    "maps/map mp fords of isen ii/map mp fords of isen ii.map",
+    "maps/map mp grey mountains/map mp grey mountains.map",
+    "maps/map mp harlindon/map mp harlindon.map",
+    "maps/map mp tournament hills/map mp tournament hills.map",
+    "maps/map mp tournament udun/map mp tournament udun.map",
+    "maps/map mp weather hills/map mp weather hills.map",
+    "maps/map mp withered heath/map mp withered heath.map",
+    "maps/map wor arnor/map wor arnor.map",
+    "maps/map wor black gate/map wor black gate.map",
+    "maps/map wor buckland/map wor buckland.map",
+    "maps/map wor cair andros/map wor cair andros.map",
+    "maps/map wor celduin/map wor celduin.map",
+    "maps/map wor dagorlad/map wor dagorlad.map",
+    "maps/map wor dead marshes/map wor dead marshes.map",
+    "maps/map wor dol guldur/map wor dol guldur.map",
+    "maps/map wor dunland/map wor dunland.map",
+    "maps/map wor enedwaith/map wor enedwaith.map",
+    "maps/map wor erebor/map wor erebor.map",
+    "maps/map wor ettenmoors/map wor ettenmoors.map",
+    "maps/map wor fangorn/map wor fangorn.map",
+    "maps/map wor forlindon/map wor forlindon.map",
+    "maps/map wor gap of rohan/map wor gap of rohan.map",
+    "maps/map wor gondor/map wor gondor.map",
+    "maps/map wor grey havens/map wor grey havens.map",
+    "maps/map wor harad/map wor harad.map",
+    "maps/map wor harlindon/map wor harlindon.map",
+    "maps/map wor helms deep/map wor helms deep.map",
+    "maps/map wor high pass/map wor high pass.map",
+    "maps/map wor iron hills/map wor iron hills.map",
+    "maps/map wor isengard/map wor isengard.map",
+    "maps/map wor ithilien/map wor ithilien.map",
+    "maps/map wor lorien/map wor lorien.map",
+    "maps/map wor minas morgul/map wor minas morgul.map",
+    "maps/map wor minas tirith/map wor minas tirith.map",
+    "maps/map wor minhiriath/map wor minhiriath.map",
+    "maps/map wor mirkwood/map wor mirkwood.map",
+    "maps/map wor mordor/map wor mordor.map",
+    "maps/map wor mount doom/map wor mount doom.map",
+    "maps/map wor osgiliath/map wor osgiliath.map",
+    "maps/map wor redhorn pass/map wor redhorn pass.map",
+    "maps/map wor rhun/map wor rhun.map",
+    "maps/map wor rivendell/map wor rivendell.map",
+    "maps/map wor rohan/map wor rohan.map",
+    "maps/map wor shire/map wor shire.map",
+    "maps/map wor tower hills/map wor tower hills.map"
+  ],
+  "files": [
+    "bases/FP_fortress_men/FP_fortress_men.bse",
+    "data/ini/object/goodfaction/structures/men/fortress.ini",
+    "bases/FP_Outpost_Men_0/FP_Outpost_Men_0.bse",
+    "bases/FP_Outpost_Men_1/FP_Outpost_Men_1.bse",
+    "data/ini/object/goodfaction/structures/men/farm.ini",
+    "bases/FP_Settlement_Men/FP_Settlement_Men.bse",
+    "bases/FP_fortress_elves/FP_fortress_elves.bse",
+    "data/ini/object/goodfaction/structures/elven/elvenfortress.ini",
+    "bases/FP_Outpost_Elves_0/FP_Outpost_Elves_0.bse",
+    "bases/FP_Outpost_Elves_1/FP_Outpost_Elves_1.bse",
+    "data/ini/object/goodfaction/structures/elven/elvenmallorntree.ini",
+    "bases/FP_Settlement_Elves/FP_Settlement_Elves.bse",
+    "bases/FP_fortress_dwarven/FP_fortress_dwarven.bse",
+    "data/ini/object/goodfaction/structures/dwarven/dwarvenfortress.ini",
+    "bases/FP_Outpost_Dwarves_0/FP_Outpost_Dwarves_0.bse",
+    "bases/FP_Outpost_Dwarves_1/FP_Outpost_Dwarves_1.bse",
+    "data/ini/object/goodfaction/structures/dwarven/dwarvenmineshaft.ini",
+    "bases/FP_Settlement_Dwarves/FP_Settlement_Dwarves.bse",
+    "bases/FP_fortress_isengard/FP_fortress_isengard.bse",
+    "data/ini/object/evilfaction/structures/isengard/isengardfortress.ini",
+    "bases/FP_Outpost_Isengard_0/FP_Outpost_Isengard_0.bse",
+    "bases/FP_Outpost_Isengard_1/FP_Outpost_Isengard_1.bse",
+    "data/ini/object/evilfaction/structures/isengard/isengardfurnace.ini",
+    "bases/FP_Settlement_Isengard/FP_Settlement_Isengard.bse",
+    "bases/FP_fortress_mordor/FP_fortress_mordor.bse",
+    "data/ini/object/evilfaction/structures/mordor/mordorfortress.ini",
+    "bases/FP_Outpost_Mordor_0/FP_Outpost_Mordor_0.bse",
+    "bases/FP_Outpost_Mordor_1/FP_Outpost_Mordor_1.bse",
+    "data/ini/object/evilfaction/structures/mordor/mordorslaughterhouse.ini",
+    "bases/FP_Settlement_Mordor/FP_Settlement_Mordor.bse",
+    "bases/FP_fortress_wild/FP_fortress_wild.bse",
+    "data/ini/object/evilfaction/structures/wild/wildfortress.ini",
+    "bases/FP_Outpost_Wild_0/FP_Outpost_Wild_0.bse",
+    "bases/FP_Outpost_Wild_1/FP_Outpost_Wild_1.bse",
+    "data/ini/object/evilfaction/structures/wild/wildmineshaft.ini",
+    "bases/FP_Settlement_Wild/FP_Settlement_Wild.bse",
+    "data/ini/object/civilian/civilianbuildings.ini",
+    "libraries/ai_men of the west/ai_men of the west.map",
+    "data/ini/commandbutton.ini",
+    "data/ini/commandset.ini",
+    "data/ini/object/fixedplots_experimental.ini",
+    "maps/map mp evendim/map mp evendim.map",
+    "maps/map mp evendim/map.ini",
+    "maps/map mp fords of isen ii/map mp fords of isen ii.map",
+    "maps/map mp fords of isen ii/map.ini",
+    "maps/map mp grey mountains/map mp grey mountains.map",
+    "maps/map mp grey mountains/map.ini",
+    "maps/map mp harlindon/map mp harlindon.map",
+    "maps/map mp harlindon/map.ini",
+    "maps/map mp tournament hills/map mp tournament hills.map",
+    "maps/map mp tournament hills/map.ini",
+    "maps/map mp tournament udun/map mp tournament udun.map",
+    "maps/map mp tournament udun/map.ini",
+    "maps/map mp weather hills/map mp weather hills.map",
+    "maps/map mp weather hills/map.ini",
+    "maps/map mp withered heath/map mp withered heath.map",
+    "maps/map mp withered heath/map.ini",
+    "maps/map wor arnor/map wor arnor.map",
+    "maps/map wor arnor/map.ini",
+    "maps/map wor black gate/map wor black gate.map",
+    "maps/map wor black gate/map.ini",
+    "maps/map wor buckland/map wor buckland.map",
+    "maps/map wor buckland/map.ini",
+    "maps/map wor cair andros/map wor cair andros.map",
+    "maps/map wor cair andros/map.ini",
+    "maps/map wor celduin/map wor celduin.map",
+    "maps/map wor celduin/map.ini",
+    "maps/map wor dagorlad/map wor dagorlad.map",
+    "maps/map wor dagorlad/map.ini",
+    "maps/map wor dead marshes/map wor dead marshes.map",
+    "maps/map wor dead marshes/map.ini",
+    "maps/map wor dol guldur/map wor dol guldur.map",
+    "maps/map wor dol guldur/map.ini",
+    "maps/map wor dunland/map wor dunland.map",
+    "maps/map wor dunland/map.ini",
+    "maps/map wor enedwaith/map wor enedwaith.map",
+    "maps/map wor enedwaith/map.ini",
+    "maps/map wor erebor/map wor erebor.map",
+    "maps/map wor erebor/map.ini",
+    "maps/map wor ettenmoors/map wor ettenmoors.map",
+    "maps/map wor ettenmoors/map.ini",
+    "maps/map wor fangorn/map wor fangorn.map",
+    "maps/map wor fangorn/map.ini",
+    "maps/map wor forlindon/map wor forlindon.map",
+    "maps/map wor forlindon/map.ini",
+    "maps/map wor gap of rohan/map wor gap of rohan.map",
+    "maps/map wor gap of rohan/map.ini",
+    "maps/map wor gondor/map wor gondor.map",
+    "maps/map wor gondor/map.ini",
+    "maps/map wor grey havens/map wor grey havens.map",
+    "maps/map wor grey havens/map.ini",
+    "maps/map wor harad/map wor harad.map",
+    "maps/map wor harad/map.ini",
+    "maps/map wor harlindon/map wor harlindon.map",
+    "maps/map wor harlindon/map.ini",
+    "maps/map wor helms deep/map wor helms deep.map",
+    "maps/map wor helms deep/map.ini",
+    "maps/map wor high pass/map wor high pass.map",
+    "maps/map wor high pass/map.ini",
+    "maps/map wor iron hills/map wor iron hills.map",
+    "maps/map wor iron hills/map.ini",
+    "maps/map wor isengard/map wor isengard.map",
+    "maps/map wor isengard/map.ini",
+    "maps/map wor ithilien/map wor ithilien.map",
+    "maps/map wor ithilien/map.ini",
+    "maps/map wor lorien/map wor lorien.map",
+    "maps/map wor lorien/map.ini",
+    "maps/map wor minas morgul/map wor minas morgul.map",
+    "maps/map wor minas morgul/map.ini",
+    "maps/map wor minas tirith/map wor minas tirith.map",
+    "maps/map wor minas tirith/map.ini",
+    "maps/map wor minhiriath/map wor minhiriath.map",
+    "maps/map wor minhiriath/map.ini",
+    "maps/map wor mirkwood/map wor mirkwood.map",
+    "maps/map wor mirkwood/map.ini",
+    "maps/map wor mordor/map wor mordor.map",
+    "maps/map wor mordor/map.ini",
+    "maps/map wor mount doom/map wor mount doom.map",
+    "maps/map wor mount doom/map.ini",
+    "maps/map wor osgiliath/map wor osgiliath.map",
+    "maps/map wor osgiliath/map.ini",
+    "maps/map wor redhorn pass/map wor redhorn pass.map",
+    "maps/map wor redhorn pass/map.ini",
+    "maps/map wor rhun/map wor rhun.map",
+    "maps/map wor rhun/map.ini",
+    "maps/map wor rivendell/map wor rivendell.map",
+    "maps/map wor rivendell/map.ini",
+    "maps/map wor rohan/map wor rohan.map",
+    "maps/map wor rohan/map.ini",
+    "maps/map wor shire/map wor shire.map",
+    "maps/map wor shire/map.ini",
+    "maps/map wor tower hills/map wor tower hills.map",
+    "maps/map wor tower hills/map.ini",
+    "data/ini/experiencelevels.ini",
+    "bases/FP_V16_WOR_IsengardCastleBaseKeep_Base_Men/FP_V16_WOR_IsengardCastleBaseKeep_Base_Men.bse",
+    "bases/FP_V16_WOR_IsengardCastleBaseKeep_Base_Elves/FP_V16_WOR_IsengardCastleBaseKeep_Base_Elves.bse",
+    "bases/FP_V16_WOR_IsengardCastleBaseKeep_Base_Dwarves/FP_V16_WOR_IsengardCastleBaseKeep_Base_Dwarves.bse",
+    "bases/FP_V16_WOR_IsengardCastleBaseKeep_Base_Isengard/FP_V16_WOR_IsengardCastleBaseKeep_Base_Isengard.bse",
+    "bases/FP_V16_WOR_IsengardCastleBaseKeep_Base_Mordor/FP_V16_WOR_IsengardCastleBaseKeep_Base_Mordor.bse",
+    "bases/FP_V16_WOR_IsengardCastleBaseKeep_Base_Wild/FP_V16_WOR_IsengardCastleBaseKeep_Base_Wild.bse",
+    "data/ini/object/evilfaction/structures/isengard/campsandcastles.ini",
+    "bases/FP_V16_WOR_GondorCastleBaseKeep_Base_Men/FP_V16_WOR_GondorCastleBaseKeep_Base_Men.bse",
+    "bases/FP_V16_WOR_GondorCastleBaseKeep_Base_Elves/FP_V16_WOR_GondorCastleBaseKeep_Base_Elves.bse",
+    "bases/FP_V16_WOR_GondorCastleBaseKeep_Base_Dwarves/FP_V16_WOR_GondorCastleBaseKeep_Base_Dwarves.bse",
+    "bases/FP_V16_WOR_GondorCastleBaseKeep_Base_Isengard/FP_V16_WOR_GondorCastleBaseKeep_Base_Isengard.bse",
+    "bases/FP_V16_WOR_GondorCastleBaseKeep_Base_Mordor/FP_V16_WOR_GondorCastleBaseKeep_Base_Mordor.bse",
+    "bases/FP_V16_WOR_GondorCastleBaseKeep_Base_Wild/FP_V16_WOR_GondorCastleBaseKeep_Base_Wild.bse",
+    "data/ini/object/goodfaction/structures/men/campsandcastles.ini",
+    "bases/FP_V16_WOR_DolGoldurCastle_Base_Men/FP_V16_WOR_DolGoldurCastle_Base_Men.bse",
+    "bases/FP_V16_WOR_DolGoldurCastle_Base_Elves/FP_V16_WOR_DolGoldurCastle_Base_Elves.bse",
+    "bases/FP_V16_WOR_DolGoldurCastle_Base_Dwarves/FP_V16_WOR_DolGoldurCastle_Base_Dwarves.bse",
+    "bases/FP_V16_WOR_DolGoldurCastle_Base_Isengard/FP_V16_WOR_DolGoldurCastle_Base_Isengard.bse",
+    "bases/FP_V16_WOR_DolGoldurCastle_Base_Mordor/FP_V16_WOR_DolGoldurCastle_Base_Mordor.bse",
+    "bases/FP_V16_WOR_DolGoldurCastle_Base_Wild/FP_V16_WOR_DolGoldurCastle_Base_Wild.bse"
+  ],
+  "revision": 16,
+  "source_directory": "source-v16",
+  "replacement_module_repairs": [
+    {
+      "object": "DwarfBarracks",
+      "kind": "ProductionUpdate",
+      "old": "ModuleTag_06",
+      "new": "FP_Auto_DwarfBarracks_ModuleTag_06"
+    },
+    {
+      "object": "DwarfBarracks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_DwarvenBarracksLevel2",
+      "new": "FP_Auto_DwarfBarracks_ModuleTag_DwarvenBarracksLevel2"
+    },
+    {
+      "object": "DwarfBarracks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_DwarvenBarracksLevel3",
+      "new": "FP_Auto_DwarfBarracks_ModuleTag_DwarvenBarracksLevel3"
+    },
+    {
+      "object": "DwarvenArcheryRange",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_DwarvenArcheryRange_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "DwarvenArcheryRange",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_DwarvenArcheryRangeLevel2CommandSet",
+      "new": "FP_Auto_DwarvenArcheryRange_ModuleTag_DwarvenArcheryRangeLevel2CommandSet"
+    },
+    {
+      "object": "DwarvenArcheryRange",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_DwarvenArcheryRangeLevel3CommandSet",
+      "new": "FP_Auto_DwarvenArcheryRange_ModuleTag_DwarvenArcheryRangeLevel3CommandSet"
+    },
+    {
+      "object": "DwarvenSiegeWorks",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_DwarvenSiegeWorks_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "DwarvenSiegeWorks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_DwarvenForgeWorksLevel2CommandSet",
+      "new": "FP_Auto_DwarvenSiegeWorks_ModuleTag_DwarvenForgeWorksLevel2CommandSet"
+    },
+    {
+      "object": "DwarvenSiegeWorks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_DwarvenForgeWorksLevel3CommandSet",
+      "new": "FP_Auto_DwarvenSiegeWorks_ModuleTag_DwarvenForgeWorksLevel3CommandSet"
+    },
+    {
+      "object": "ElvenBarracks",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_ElvenBarracks_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "ElvenBarracks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_ElvenBarracksLevel2CommandSet",
+      "new": "FP_Auto_ElvenBarracks_ModueTag_ElvenBarracksLevel2CommandSet"
+    },
+    {
+      "object": "ElvenBarracks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_ElvenBarracksLevel3CommandSet",
+      "new": "FP_Auto_ElvenBarracks_ModueTag_ElvenBarracksLevel3CommandSet"
+    },
+    {
+      "object": "ElvenGreenPasture",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_ElvenGreenPasture_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "ElvenGreenPasture",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_ElvenGreenPastureLevel2CommandSet",
+      "new": "FP_Auto_ElvenGreenPasture_ModueTag_ElvenGreenPastureLevel2CommandSet"
+    },
+    {
+      "object": "ElvenGreenPasture",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_ElvenGreenPastureLevel3CommandSet",
+      "new": "FP_Auto_ElvenGreenPasture_ModueTag_ElvenGreenPastureLevel3CommandSet"
+    },
+    {
+      "object": "EregionForge",
+      "kind": "ProductionUpdate",
+      "old": "ModuleTag_06",
+      "new": "FP_Auto_EregionForge_ModuleTag_06"
+    },
+    {
+      "object": "EregionForge",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_CaveLevel2CommandSet",
+      "new": "FP_Auto_EregionForge_ModueTag_CaveLevel2CommandSet"
+    },
+    {
+      "object": "EregionForge",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_CaveLevel3CommandSet",
+      "new": "FP_Auto_EregionForge_ModueTag_CaveLevel3CommandSet"
+    },
+    {
+      "object": "GoblinCave",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_GoblinCave_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "GoblinCave",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_CaveLevel2CommandSet",
+      "new": "FP_Auto_GoblinCave_ModueTag_CaveLevel2CommandSet"
+    },
+    {
+      "object": "GoblinCave",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_CaveLevel3CommandSet",
+      "new": "FP_Auto_GoblinCave_ModueTag_CaveLevel3CommandSet"
+    },
+    {
+      "object": "GoblinFissure",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_GoblinFissure_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "GoblinFissure",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_FissureLevel2CommandSet",
+      "new": "FP_Auto_GoblinFissure_ModueTag_FissureLevel2CommandSet"
+    },
+    {
+      "object": "GoblinFissure",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_FissureLevel3CommandSet",
+      "new": "FP_Auto_GoblinFissure_ModueTag_FissureLevel3CommandSet"
+    },
+    {
+      "object": "GondorArcherRange",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_GondorArcherRange_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "GondorArcherRange",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_ArcheryRangeLevel2CommandSet",
+      "new": "FP_Auto_GondorArcherRange_ModueTag_ArcheryRangeLevel2CommandSet"
+    },
+    {
+      "object": "GondorArcherRange",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_ArcheryRangeLevel3CommandSet",
+      "new": "FP_Auto_GondorArcherRange_ModueTag_ArcheryRangeLevel3CommandSet"
+    },
+    {
+      "object": "GondorBarracks",
+      "kind": "ProductionUpdate",
+      "old": "ModuleTag_06",
+      "new": "FP_Auto_GondorBarracks_ModuleTag_06"
+    },
+    {
+      "object": "GondorBarracks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_BarracksLevel2CommandSet",
+      "new": "FP_Auto_GondorBarracks_ModueTag_BarracksLevel2CommandSet"
+    },
+    {
+      "object": "GondorBarracks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_BarracksLevel3CommandSet",
+      "new": "FP_Auto_GondorBarracks_ModueTag_BarracksLevel3CommandSet"
+    },
+    {
+      "object": "GondorForge",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_GondorForge_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "GondorForge",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_CaveLevel2CommandSet",
+      "new": "FP_Auto_GondorForge_ModueTag_CaveLevel2CommandSet"
+    },
+    {
+      "object": "GondorForge",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_CaveLevel3CommandSet",
+      "new": "FP_Auto_GondorForge_ModueTag_CaveLevel3CommandSet"
+    },
+    {
+      "object": "GondorStable",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_GondorStable_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "GondorStable",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_StableLevel2CommandSet",
+      "new": "FP_Auto_GondorStable_ModueTag_StableLevel2CommandSet"
+    },
+    {
+      "object": "GondorStable",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_StableLevel3CommandSet",
+      "new": "FP_Auto_GondorStable_ModueTag_StableLevel3CommandSet"
+    },
+    {
+      "object": "GondorWorkshop",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_GondorWorkshop_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "GondorWorkshop",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_WorkshopLevel2CommandSet",
+      "new": "FP_Auto_GondorWorkshop_ModueTag_WorkshopLevel2CommandSet"
+    },
+    {
+      "object": "GondorWorkshop",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_WorkshopLevel3CommandSet",
+      "new": "FP_Auto_GondorWorkshop_ModueTag_WorkshopLevel3CommandSet"
+    },
+    {
+      "object": "IsengardArmory",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_IsengardArmory_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "IsengardArmory",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_Level12",
+      "new": "FP_Auto_IsengardArmory_ModuleTag_Level12"
+    },
+    {
+      "object": "IsengardArmory",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_Level23",
+      "new": "FP_Auto_IsengardArmory_ModuleTag_Level23"
+    },
+    {
+      "object": "IsengardSiegeWorks",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_IsengardSiegeWorks_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "IsengardSiegeWorks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_IsengardSiegeWorksLevel2CommandSet",
+      "new": "FP_Auto_IsengardSiegeWorks_ModuleTag_IsengardSiegeWorksLevel2CommandSet"
+    },
+    {
+      "object": "IsengardSiegeWorks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_IsengardSiegeWorksLevel3CommandSet",
+      "new": "FP_Auto_IsengardSiegeWorks_ModuleTag_IsengardSiegeWorksLevel3CommandSet"
+    },
+    {
+      "object": "IsengardUrukPit",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_IsengardUrukPit_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "IsengardUrukPit",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_IsengardUrukPitLevel2CommandSet",
+      "new": "FP_Auto_IsengardUrukPit_ModuleTag_IsengardUrukPitLevel2CommandSet"
+    },
+    {
+      "object": "IsengardUrukPit",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_IsengardUrukPitLevel3CommandSet",
+      "new": "FP_Auto_IsengardUrukPit_ModuleTag_IsengardUrukPitLevel3CommandSet"
+    },
+    {
+      "object": "IsengardWargPit",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_IsengardWargPit_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "IsengardWargPit",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_IsengardWargPitLevel2CommandSet",
+      "new": "FP_Auto_IsengardWargPit_ModuleTag_IsengardWargPitLevel2CommandSet"
+    },
+    {
+      "object": "IsengardWargPit",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_IsengardWargPitLevel3CommandSet",
+      "new": "FP_Auto_IsengardWargPit_ModuleTag_IsengardWargPitLevel3CommandSet"
+    },
+    {
+      "object": "MordorHaradrimPalace",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_MordorHaradrimPalace_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "MordorHaradrimPalace",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorHaradrimPalaceLevel2",
+      "new": "FP_Auto_MordorHaradrimPalace_ModuleTag_MordorHaradrimPalaceLevel2"
+    },
+    {
+      "object": "MordorHaradrimPalace",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorHaradrimPalaceLevel3",
+      "new": "FP_Auto_MordorHaradrimPalace_ModuleTag_MordorHaradrimPalaceLevel3"
+    },
+    {
+      "object": "MordorMumakilPen",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_MordorMumakilPen_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "MordorMumakilPen",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorMumakilPenLevel2",
+      "new": "FP_Auto_MordorMumakilPen_ModuleTag_MordorMumakilPenLevel2"
+    },
+    {
+      "object": "MordorMumakilPen",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorMumakilPenLevel3",
+      "new": "FP_Auto_MordorMumakilPen_ModuleTag_MordorMumakilPenLevel3"
+    },
+    {
+      "object": "MordorOrcPit",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_MordorOrcPit_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "MordorOrcPit",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorOrcPitLevel2",
+      "new": "FP_Auto_MordorOrcPit_ModuleTag_MordorOrcPitLevel2"
+    },
+    {
+      "object": "MordorOrcPit",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorOrcPitLevel3",
+      "new": "FP_Auto_MordorOrcPit_ModuleTag_MordorOrcPitLevel3"
+    },
+    {
+      "object": "MordorSiegeWorks",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_MordorSiegeWorks_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "MordorSiegeWorks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorSiegeWorksLevel2",
+      "new": "FP_Auto_MordorSiegeWorks_ModuleTag_MordorSiegeWorksLevel2"
+    },
+    {
+      "object": "MordorSiegeWorks",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorSiegeWorksLevel3",
+      "new": "FP_Auto_MordorSiegeWorks_ModuleTag_MordorSiegeWorksLevel3"
+    },
+    {
+      "object": "MordorTavern",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_MordorTavern_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "MordorTavern",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorTavernLevel2",
+      "new": "FP_Auto_MordorTavern_ModuleTag_MordorTavernLevel2"
+    },
+    {
+      "object": "MordorTavern",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorTavernLevel3",
+      "new": "FP_Auto_MordorTavern_ModuleTag_MordorTavernLevel3"
+    },
+    {
+      "object": "MordorTrollCage",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_MordorTrollCage_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "MordorTrollCage",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorTrollCageLevel2",
+      "new": "FP_Auto_MordorTrollCage_ModuleTag_MordorTrollCageLevel2"
+    },
+    {
+      "object": "MordorTrollCage",
+      "kind": "CommandSetUpgrade",
+      "old": "ModuleTag_MordorTrollCageLevel3",
+      "new": "FP_Auto_MordorTrollCage_ModuleTag_MordorTrollCageLevel3"
+    },
+    {
+      "object": "WildSpiderPit",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_WildSpiderPit_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "WildSpiderPit",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_SpiderPitLevel2CommandSet",
+      "new": "FP_Auto_WildSpiderPit_ModueTag_SpiderPitLevel2CommandSet"
+    },
+    {
+      "object": "WildSpiderPit",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_SpiderPitLevel3CommandSet",
+      "new": "FP_Auto_WildSpiderPit_ModueTag_SpiderPitLevel3CommandSet"
+    },
+    {
+      "object": "WildTreasureTrove",
+      "kind": "ProductionUpdate",
+      "old": "ProductionUpdateModuleTag",
+      "new": "FP_Auto_WildTreasureTrove_ProductionUpdateModuleTag"
+    },
+    {
+      "object": "WildTreasureTrove",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_TreasureTroveLevel2CommandSet",
+      "new": "FP_Auto_WildTreasureTrove_ModueTag_TreasureTroveLevel2CommandSet"
+    },
+    {
+      "object": "WildTreasureTrove",
+      "kind": "CommandSetUpgrade",
+      "old": "ModueTag_TreasureTroveLevel3CommandSet",
+      "new": "FP_Auto_WildTreasureTrove_ModueTag_TreasureTroveLevel3CommandSet"
+    }
+  ],
+  "experience_profiles_location": "data/ini/experiencelevels.ini",
+  "experience_profiles_moved": [
+    "DwarvenArcheryRangeLevel2",
+    "DwarvenArcheryRangeLevel3",
+    "DwarvenBarracksLevel2",
+    "DwarvenBarracksLevel3",
+    "DwarvenForgeWorksLevel2",
+    "DwarvenForgeWorksLevel3",
+    "ElvenBarracksLevel2",
+    "ElvenBarracksLevel3",
+    "ElvenGreenPastureLevel2",
+    "ElvenGreenPastureLevel3",
+    "EregionForgeLevel2",
+    "EregionForgeLevel3",
+    "GondorArcherRangeLevel2",
+    "GondorArcherRangeLevel3",
+    "GondorBarracksLevel2",
+    "GondorBarracksLevel3",
+    "GondorForgeLevel2",
+    "GondorForgeLevel3",
+    "GondorStableLevel2",
+    "GondorStableLevel3",
+    "GondorWorkshopLevel2",
+    "GondorWorkshopLevel3",
+    "IsengardArmoryLevel2",
+    "IsengardArmoryLevel3",
+    "IsengardSiegeWorksLevel2",
+    "IsengardSiegeWorksLevel3",
+    "IsengardUrukPitLevel2",
+    "IsengardUrukPitLevel3",
+    "IsengardWargPitLevel2",
+    "IsengardWargPitLevel3",
+    "MordorHaradrimPalaceLevel2",
+    "MordorHaradrimPalaceLevel3",
+    "MordorMumakilPenLevel2",
+    "MordorMumakilPenLevel3",
+    "MordorOrcPitLevel2",
+    "MordorOrcPitLevel3",
+    "MordorSiegeWorksLevel2",
+    "MordorSiegeWorksLevel3",
+    "MordorTavernLevel2",
+    "MordorTavernLevel3",
+    "MordorTrollCageLevel2",
+    "MordorTrollCageLevel3",
+    "WildCaveLevel2",
+    "WildCaveLevel3",
+    "WildFissureLevel2",
+    "WildFissureLevel3",
+    "WildSpiderPitLevel2",
+    "WildSpiderPitLevel3",
+    "WildTreasureTroveLevel2",
+    "WildTreasureTroveLevel3"
+  ],
+  "fixed_income": {
+    "reference": "BFME2 1.09v3 source, maximum income",
+    "buildings": {
+      "DwarvenMineShaft": {
+        "amount_expression": "DWARVEN_MINE_MONEY_AMOUNT",
+        "interval_expression": "DWARVEN_MINE_MONEY_TIME",
+        "amount": 25,
+        "interval_ms": 6000
+      },
+      "ElvenMallornTree": {
+        "amount_expression": "ELVEN_MALLORN_TREE_MONEY_AMOUNT",
+        "interval_expression": "ELVEN_MALLORN_TREE_MONEY_TIME",
+        "amount": 25,
+        "interval_ms": 6000
+      },
+      "GondorFarm": {
+        "amount_expression": "GONDOR_FARM_MONEY_AMOUNT",
+        "interval_expression": "GONDOR_FARM_MONEY_TIME",
+        "amount": 25,
+        "interval_ms": 6000
+      },
+      "IsengardFurnace": {
+        "amount_expression": "ISENGARD_FURNACE_MONEY_AMOUNT",
+        "interval_expression": "ISENGARD_FURNACE_MONEY_TIME",
+        "amount": 25,
+        "interval_ms": 6000
+      },
+      "MordorSlaughterHouse": {
+        "amount_expression": "MORDOR_SLAUGHTERHOUSE_MONEY_AMOUNT",
+        "interval_expression": "MORDOR_SLAUGHTERHOUSE_MONEY_TIME",
+        "amount": 25,
+        "interval_ms": 6000
+      },
+      "WildMineShaft": {
+        "amount_expression": "GOBLIN_MINE_MONEY_AMOUNT",
+        "interval_expression": "GOBLIN_MINE_MONEY_TIME",
+        "amount": 25,
+        "interval_ms": 6000
+      }
+    },
+    "source": "https://raw.githubusercontent.com/ValheruGR/BFME2/master/1.09v3/data/ini/gamedata.ini"
+  },
+  "outpost_health": 2700,
+  "removed_rubble_modules": [
+    [
+      "ElvenBattleTower",
+      "ModuleTag_IWantRubble"
+    ],
+    [
+      "GoblinCave",
+      "ModuleTag_IWantRubble"
+    ],
+    [
+      "IsengardWargSentry",
+      "ModuleTag_IWantRubble"
+    ],
+    [
+      "WildMineShaft",
+      "ModuleTag_IWantRubble"
+    ],
+    [
+      "WildSpiderPit",
+      "ModuleTag_IWantRubble"
+    ]
+  ],
+  "AI_supplementary_production": {},
+  "AI_scout_types": {
+    "Men": "GondorFighterHorde",
+    "Elves": "ElvenLorienWarriorHorde",
+    "Dwarves": "DwarvenGuardianHorde",
+    "Isengard": "IsengardFighterHorde",
+    "Mordor": "MordorFighterHorde",
+    "Wild": "GoblinFighterHorde"
+  },
+  "camera_height_range": "Native minimum retained; map maximum at least 900",
+  "camera_parser_fix": "Removed unsupported MinCameraHeight and MaxCameraHeight; retained original-game DefaultCamera fields",
+  "camera_rollback": "Only cameraMaxHeight changed; ground bounds and map.ini remain v11",
+  "AI_crash_mitigation": "Removed experimental command-button recruitment and construction calls; native foundation construction restored with keep-alive guards",
+  "neutral_sites": {
+    "KeepDeathKillsEverything": false,
+    "FadeTime": 1.0,
+    "reason": "Preserve native site instead of deleting it with the keep",
+    "recapture": "Native rules; remaining buildings must be destroyed"
+  },
+  "outpost_hero_menus": {
+    "Men": {
+      "object": "FP_MenOutpostKeep",
+      "commandset": "FP_OutpostHeroes_Men",
+      "hero_buttons": [
+        "Command_RingHeroReviveSlot",
+        "Command_CreateAHeroReviveSlot",
+        "Command_GenericReviveSlot1",
+        "Command_GenericReviveSlot2",
+        "Command_GenericReviveSlot3",
+        "Command_GenericReviveSlot4",
+        "Command_GenericReviveSlot5",
+        "Command_GenericReviveSlot6",
+        "Command_GenericReviveSlot7"
+      ]
+    },
+    "Elves": {
+      "object": "FP_ElvesOutpostKeep",
+      "commandset": "FP_OutpostHeroes_Elves",
+      "hero_buttons": [
+        "Command_RingHeroReviveSlot",
+        "Command_CreateAHeroReviveSlot",
+        "Command_GenericReviveSlot1",
+        "Command_GenericReviveSlot2",
+        "Command_GenericReviveSlot3",
+        "Command_GenericReviveSlot4",
+        "Command_GenericReviveSlot5",
+        "Command_GenericReviveSlot6",
+        "Command_GenericReviveSlot7"
+      ]
+    },
+    "Dwarves": {
+      "object": "FP_DwarvesOutpostKeep",
+      "commandset": "FP_OutpostHeroes_Dwarves",
+      "hero_buttons": [
+        "Command_RingHeroReviveSlot",
+        "Command_CreateAHeroReviveSlot",
+        "Command_GenericReviveSlot1",
+        "Command_GenericReviveSlot2",
+        "Command_GenericReviveSlot3",
+        "Command_GenericReviveSlot4",
+        "Command_GenericReviveSlot5",
+        "Command_GenericReviveSlot6",
+        "Command_GenericReviveSlot7"
+      ]
+    },
+    "Isengard": {
+      "object": "FP_IsengardOutpostKeep",
+      "commandset": "FP_OutpostHeroes_Isengard",
+      "hero_buttons": [
+        "Command_RingHeroReviveSlot",
+        "Command_CreateAHeroReviveSlot",
+        "Command_GenericReviveSlot1",
+        "Command_GenericReviveSlot2",
+        "Command_GenericReviveSlot3",
+        "Command_GenericReviveSlot4",
+        "Command_GenericReviveSlot5",
+        "Command_GenericReviveSlot6",
+        "Command_GenericReviveSlot7"
+      ]
+    },
+    "Mordor": {
+      "object": "FP_MordorOutpostKeep",
+      "commandset": "FP_OutpostHeroes_Mordor",
+      "hero_buttons": [
+        "Command_RingHeroReviveSlot",
+        "Command_CreateAHeroReviveSlot",
+        "Command_GenericReviveSlot1",
+        "Command_GenericReviveSlot2",
+        "Command_GenericReviveSlot3",
+        "Command_GenericReviveSlot4",
+        "Command_GenericReviveSlot5",
+        "Command_GenericReviveSlot6",
+        "Command_GenericReviveSlot7"
+      ]
+    },
+    "Wild": {
+      "object": "FP_WildOutpostKeep",
+      "commandset": "FP_OutpostHeroes_Wild",
+      "hero_buttons": [
+        "Command_RingHeroReviveSlot",
+        "Command_CreateAHeroReviveSlot",
+        "Command_GenericReviveSlot1",
+        "Command_GenericReviveSlot2",
+        "Command_GenericReviveSlot3",
+        "Command_GenericReviveSlot4",
+        "Command_GenericReviveSlot5",
+        "Command_GenericReviveSlot6",
+        "Command_GenericReviveSlot7"
+      ]
+    }
+  },
+  "launcher_active_patch_observed": "Vanilla (1.06)",
+  "patch_switch_performed": false,
+  "AI_foundation_occupancy_guard": {
+    "condition": "NOT UNIT_HAS_OBJECT_STATUS UNSELECTABLE",
+    "scripts": 72,
+    "purpose": "Do not repeat construction on an occupied foundation",
+    "rebuild": "Native FoundationAIUpdate clears UNSELECTABLE after child disappears"
+  },
+  "map_module_repairs": {
+    "maps/map wor helms deep/map.ini": [
+      {
+        "object": "IsengardSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_IsengardSiegeWorksLevel2CommandSet",
+        "new": "ModuleTag_IsengardSiegeWorksLevel2CommandSet_ForMP",
+        "line": 1349
+      },
+      {
+        "object": "IsengardSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_IsengardSiegeWorksLevel3CommandSet",
+        "new": "ModuleTag_IsengardSiegeWorksLevel3CommandSet_ForMP",
+        "line": 1357
+      },
+      {
+        "object": "MordorSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_MordorSiegeWorksLevel2",
+        "new": "ModuleTag_MordorSiegeWorksLevel2_ForMP",
+        "line": 1540
+      },
+      {
+        "object": "MordorSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_MordorSiegeWorksLevel3",
+        "new": "ModuleTag_MordorSiegeWorksLevel3_ForMP",
+        "line": 1548
+      }
+    ],
+    "maps/map wor isengard/map.ini": [
+      {
+        "object": "IsengardSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_IsengardSiegeWorksLevel2CommandSet",
+        "new": "ModuleTag_IsengardSiegeWorksLevel2CommandSet_ForMP",
+        "line": 1313
+      },
+      {
+        "object": "IsengardSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_IsengardSiegeWorksLevel3CommandSet",
+        "new": "ModuleTag_IsengardSiegeWorksLevel3CommandSet_ForMP",
+        "line": 1321
+      },
+      {
+        "object": "MordorSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_MordorSiegeWorksLevel2",
+        "new": "ModuleTag_MordorSiegeWorksLevel2_ForMP",
+        "line": 1504
+      },
+      {
+        "object": "MordorSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_MordorSiegeWorksLevel3",
+        "new": "ModuleTag_MordorSiegeWorksLevel3_ForMP",
+        "line": 1512
+      }
+    ],
+    "maps/map wor minas morgul/map.ini": [
+      {
+        "object": "IsengardSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_IsengardSiegeWorksLevel2CommandSet",
+        "new": "ModuleTag_IsengardSiegeWorksLevel2CommandSet_ForMP",
+        "line": 1311
+      },
+      {
+        "object": "IsengardSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_IsengardSiegeWorksLevel3CommandSet",
+        "new": "ModuleTag_IsengardSiegeWorksLevel3CommandSet_ForMP",
+        "line": 1319
+      },
+      {
+        "object": "MordorSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_MordorSiegeWorksLevel2",
+        "new": "ModuleTag_MordorSiegeWorksLevel2_ForMP",
+        "line": 1502
+      },
+      {
+        "object": "MordorSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_MordorSiegeWorksLevel3",
+        "new": "ModuleTag_MordorSiegeWorksLevel3_ForMP",
+        "line": 1510
+      }
+    ],
+    "maps/map wor minas tirith/map.ini": [
+      {
+        "object": "IsengardSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_IsengardSiegeWorksLevel2CommandSet",
+        "new": "ModuleTag_IsengardSiegeWorksLevel2CommandSet_ForMP",
+        "line": 1371
+      },
+      {
+        "object": "IsengardSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_IsengardSiegeWorksLevel3CommandSet",
+        "new": "ModuleTag_IsengardSiegeWorksLevel3CommandSet_ForMP",
+        "line": 1379
+      },
+      {
+        "object": "MordorSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_MordorSiegeWorksLevel2",
+        "new": "ModuleTag_MordorSiegeWorksLevel2_ForMP",
+        "line": 1562
+      },
+      {
+        "object": "MordorSiegeWorks",
+        "operation": "replacemodule",
+        "old": "ModuleTag_MordorSiegeWorksLevel3",
+        "new": "ModuleTag_MordorSiegeWorksLevel3_ForMP",
+        "line": 1570
+      }
+    ]
+  },
+  "scenario_castles": {
+    "maps/map wor dol guldur/map wor dol guldur.map": [
+      {
+        "original": "WOR_DolGoldurCastle",
+        "replacement": "FP_V16_WOR_DolGoldurCastle_Wrapper",
+        "position": [
+          3486.449951171875,
+          3282.3701171875,
+          0.0
+        ]
+      }
+    ],
+    "maps/map wor isengard/map wor isengard.map": [
+      {
+        "original": "WOR_IsengardCastleBaseKeep",
+        "replacement": "FP_V16_WOR_IsengardCastleBaseKeep_Wrapper",
+        "position": [
+          942.6199951171875,
+          1245.1700439453125,
+          0.0
+        ]
+      }
+    ],
+    "maps/map wor minas tirith/map wor minas tirith.map": [
+      {
+        "original": "WOR_GondorCastleBaseKeep",
+        "replacement": "FP_V16_WOR_GondorCastleBaseKeep_Wrapper",
+        "position": [
+          1519.2568359375,
+          2404.89501953125,
+          0.0
+        ]
+      }
+    ]
+  },
+  "atmospheric_fog": false,
+  "neutral_minimap": {
+    "priority": "STRUCTURE",
+    "always_visible": true,
+    "reveal_to_all": true,
+    "shroud_clearing_range": 0
+  }
+}

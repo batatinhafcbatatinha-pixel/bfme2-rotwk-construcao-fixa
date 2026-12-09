@@ -1,0 +1,36 @@
+{
+  "source_sha256": "f008b587570bad693981dc7218588c81d192a1e064b0f7f861539c51156a7640",
+  "payload_sha256": "5bebc03a9c43c6d0b57a7468fdad2e8994cd37557e34ad0fcbb6f2c2a8d790c7",
+  "base": 268435456,
+  "command_types": {
+    "24": "SPECIAL_POWER",
+    "32": "SPECIAL_POWER_FROM_COMMAND_CENTER",
+    "38": "SPELL_BOOK"
+  },
+  "hooks": [
+    {
+      "address": 8564958,
+      "old": "b89c75b800",
+      "wrapper": 0,
+      "size": 370,
+      "external": 366,
+      "target": 8564963
+    },
+    {
+      "address": 8585276,
+      "old": "b8807ab800",
+      "wrapper": 370,
+      "size": 370,
+      "external": 736,
+      "target": 8585281
+    },
+    {
+      "address": 8590513,
+      "old": "558bec83ec3c",
+      "wrapper": 740,
+      "size": 371,
+      "external": 1107,
+      "target": 8590519
+    }
+  ]
+}

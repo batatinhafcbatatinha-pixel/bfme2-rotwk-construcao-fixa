@@ -1,0 +1,64 @@
+﻿BFME1 Construction - RotWK v16 (Experimental)
+Autor: ddelux19
+
+ESCOLHA UMA DAS DUAS FORMAS DE ABRIR
+
+1. SEM EDITAR ATALHO (PASTA COM INICIADOR)
+Extraia o ZIP. Copie a pasta BFME1-Construction-RotWK-v16 inteira para dentro
+da pasta do jogo, ao lado de lotrbfme2ep1.exe. Exemplo de estrutura:
+  Pasta do jogo\lotrbfme2ep1.exe
+  Pasta do jogo\BFME1-Construction-RotWK-v16\JOGAR-PLAY.cmd
+  Pasta do jogo\BFME1-Construction-RotWK-v16\FixedPlots-EXPERIMENTAL-v16.big
+Abra JOGAR-PLAY.cmd com dois cliques. Ele passa o BIG automaticamente.
+Voce pode criar um atalho para esse CMD sem editar seu campo Destino.
+O atalho normal do jogo continua abrindo sem o BIG. Apenas copiar a
+pasta nao ativa o mod no atalho normal: abra pelo iniciador incluido.
+
+2. BIG PELO ATALHO
+Extraia a pasta para qualquer local. Copie o atalho normal do jogo.
+Em Propriedades > Destino, preserve o executavel e acrescente:
+  -mod "C:\Mods\BFME1-Construction-RotWK-v16\FixedPlots-EXPERIMENTAL-v16.big"
+Substitua o caminho acima pelo caminho real do BIG extraido.
+Exemplo completo, ajustando ambos os caminhos para o seu computador:
+  "C:\Jogos\RotWK\lotrbfme2ep1.exe" -mod "C:\Mods\BFME1-Construction-RotWK-v16\FixedPlots-EXPERIMENTAL-v16.big"
+Mantenha as aspas. Em Iniciar em, use a pasta do jogo. Nao adicione
+um segundo -mod a um atalho que ja carrega outro mod.
+
+RECURSOS
+Seis terrenos na base; postos conquistaveis com tres terrenos;
+assentamentos de recursos; evolucao de edificios por producao e pesquisa;
+renda fixa; menus de herois nos postos; scripts de construcao e expansao
+da IA adaptados; 303 mapas de Skirmish convertidos; zoom ampliado.
+A v16 adiciona terrenos aos castelos especiais, desativa a neblina
+atmosferica e ajusta as bandeiras neutras para visibilidade no minimapa.
+A iluminacao original e a nevoa de guerra sao preservadas.
+
+REQUISITOS E ESTADO
+Base: dados da instalacao RotWK 2.02 usada no desenvolvimento.
+Outras instalacoes, subversoes e executaveis nao foram validados.
+Requer o jogo instalado. Pacote exclusivo para RotWK.
+Uso experimental em Skirmish local. Comece uma partida NOVA.
+Campanha, Guerra do Anel, multiplayer e mapas externos nao validados.
+Os arquivos v16 foram conferidos; teste visual dos novos ajustes,
+comportamento da IA e estabilidade em partidas longas ainda pendentes.
+
+CORRECOES ADICIONAIS DO ROTWK
+O BIG nao contem as correcoes do executavel: poderes com alvo no botao
+direito e protecao contra uma falha do interpretador APT da interface.
+Com a pasta do mod dentro da pasta do RotWK e o jogo fechado, execute
+INSTALAR-FIXES-ROTWK.cmd uma vez. Se houver acesso negado, use Executar
+como administrador. O instalador so aceita o executavel exato verificado
+no desenvolvimento; outra versao sera recusada sem alterar o jogo.
+Nao troque seu patch para forcar a instalacao. O BIG pode ser carregado
+separadamente, mas nao inclui essas correcoes e pode repetir o crash.
+O instalador guarda lotrbfme2ep1.exe.bfme1-construction-original.bak.
+RESTAURAR-EXE-ROTWK.cmd restaura esse backup apos conferir os hashes.
+As correcoes afetam tambem o jogo aberto sem o mod ate serem restauradas.
+Nao ha executavel do jogo incluido: o pacote aplica apenas as diferencas
+ao arquivo compativel do usuario. Nao altera game.dat. Uma atualizacao
+pode substituir o executavel e remover as correcoes.
+
+REMOCAO
+Feche o jogo e remova a pasta do mod e seu atalho opcional.
+No RotWK, restaure primeiro o executavel se instalou os fixes.
+Para jogar sem o BIG, use o atalho normal sem -mod.

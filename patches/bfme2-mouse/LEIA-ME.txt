@@ -1,0 +1,45 @@
+﻿BFME1 Construction - BFME2 v16 (Experimental)
+Atualizacao do pacote: iniciador com botao direito
+Autor: ddelux19
+
+COMO JOGAR
+1. Extraia o ZIP.
+2. Copie a pasta BFME1-Construction-BFME2-v16 inteira para dentro da
+   pasta do BFME2, onde ficam lotrbfme2.exe e game.dat.
+3. Feche o jogo e escolha como abrir:
+
+   JOGAR-PLAY.cmd
+   Abre o nosso mod com os controles normais do jogo.
+
+   JOGAR-COM-BOTAO-DIREITO.bat
+   Abre o mesmo mod e permite aplicar poderes com alvo usando o botao
+   direito do mouse. Aceite a permissao de administrador do Windows.
+
+O BAT aplica a mudanca somente enquanto essa sessao do jogo esta aberta.
+Nao instala uma alteracao permanente. Para voltar aos controles normais,
+feche o jogo e abra JOGAR-PLAY.cmd. Nao precisa instalar Python.
+Mantenha todos os arquivos juntos: nao copie apenas o BAT.
+
+Se aparecer "versao incompativel", esse executavel do BFME2 nao aceita
+a correcao do mouse. Use JOGAR-PLAY.cmd para abrir o mod normalmente.
+
+PREFERE USAR O BIG NO ATALHO?
+Extraia a pasta onde quiser. Copie seu atalho normal do BFME2 e adicione
+ao final do campo Destino, depois do caminho do executavel:
+  -mod "C:\Mods\BFME1-Construction-BFME2-v16\FixedPlots-EXPERIMENTAL-v16.big"
+Troque o exemplo pelo caminho real do BIG. Mantenha as aspas.
+Esse metodo abre o mod com os controles normais, sem a correcao do mouse.
+
+SOBRE O MOD
+Construcao inspirada no BFME1: seis terrenos na base, postos e
+assentamentos conquistaveis, evolucao de edificios, renda fixa,
+IA adaptada, zoom ampliado e 46 mapas de Skirmish convertidos.
+O conteudo do BIG continua sendo a v16; esta atualizacao adiciona o BAT.
+
+Base: BFME2 1.06. Compatibilidade completa com 1.09 nao validada.
+A correcao do mouse funciona apenas no executavel compativel verificado.
+Versao experimental para Skirmish local. Comece uma partida nova.
+
+PARA REMOVER
+Feche o jogo e apague a pasta do mod. Seus arquivos do jogo nao sao
+substituidos por este iniciador.

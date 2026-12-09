@@ -1,0 +1,23 @@
+{
+  "patch": "BFME2 1.09v3",
+  "source": "https://raw.githubusercontent.com/ValheruGR/BFME2/master/1.09v3/data/ini/gamedata.ini",
+  "source_object_example": "https://raw.githubusercontent.com/ValheruGR/BFME2/master/1.09v3/data/ini/object/goodfaction/structures/men/farm.ini",
+  "verified_on": "2026-10-05",
+  "scope": "Level-one maximum TerrainResourceBehavior income; excludes lumber harvesting, upgrades, level bonuses and the rest of the patch balance",
+  "macros": {
+    "GONDOR_FARM_MONEY_AMOUNT": 25,
+    "GONDOR_FARM_MONEY_TIME": 6000,
+    "ELVEN_MALLORN_TREE_MONEY_AMOUNT": 25,
+    "ELVEN_MALLORN_TREE_MONEY_TIME": 6000,
+    "DWARVEN_MINE_MONEY_AMOUNT": 25,
+    "DWARVEN_MINE_MONEY_TIME": 6000,
+    "ISENGARD_FURNACE_MONEY_AMOUNT": 25,
+    "ISENGARD_FURNACE_MONEY_TIME": 6000,
+    "MORDOR_SLAUGHTERHOUSE_MONEY_AMOUNT": 25,
+    "MORDOR_SLAUGHTERHOUSE_MONEY_TIME": 6000,
+    "GOBLIN_MINE_MONEY_AMOUNT": 25,
+    "GOBLIN_MINE_MONEY_TIME": 6000
+  },
+  "launcher_active_patch_observed": "Vanilla (1.06)",
+  "launcher_patch_changed": false
+}

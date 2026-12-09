@@ -1,0 +1,10 @@
+# Binários do jogo (copyright da EA) e saídas geradas
+*.exe
+*.bak
+*.big
+*.map
+*.dmp
+*.zip
+*.lnk
+__pycache__/
+*.pyc
